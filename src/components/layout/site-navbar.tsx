@@ -1,12 +1,5 @@
 'use client'
 
-import React, { useEffect, useState } from 'react'
-import { useLocale, useTranslations } from 'next-intl'
-import { useTheme } from 'next-themes'
-import { Download, FileText, Github, Languages, Menu, Moon, Sun } from 'lucide-react'
-import { Link, usePathname, useRouter } from '@/i18n/navigation'
-import { getPortfolioData } from '@/data/portfolio'
-import { cn } from '@/lib/utils'
 import { Button } from '@/components/ui/button'
 import {
   Sheet,
@@ -17,6 +10,13 @@ import {
   SheetTitle,
   SheetTrigger
 } from '@/components/ui/sheet'
+import { getPortfolioData } from '@/data/portfolio'
+import { Link, usePathname, useRouter } from '@/i18n/navigation'
+import { cn } from '@/lib/utils'
+import { Download, FileText, Github, Languages, Menu, Moon, Sun } from 'lucide-react'
+import { useLocale, useTranslations } from 'next-intl'
+import { useTheme } from 'next-themes'
+import React, { useEffect, useState } from 'react'
 
 export function SiteNavbar() {
   const locale = useLocale()
@@ -137,7 +137,7 @@ export function SiteNavbar() {
             size='sm'
             className='hidden h-9 rounded-lg sm:inline-flex'
           >
-            <Link href='/resume'>
+            <Link href={`${locale}/resume`}>
               <FileText className='size-3.5' />
               <span>{t('resumeBtn')}</span>
             </Link>
