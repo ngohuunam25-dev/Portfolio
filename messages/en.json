@@ -1,0 +1,1067 @@
+{
+  "Metadata": {
+    "titleDefault": "{fullName} ({displayName}) — {role}",
+    "titleTemplate": "%s | {fullName}",
+    "keywords": [
+      "Ngo Huu Nam",
+      "NamNH",
+      "Frontend Engineer",
+      "Frontend Developer",
+      "React.js",
+      "Next.js",
+      "TypeScript",
+      "Angular 17",
+      "Portfolio"
+    ]
+  },
+  "Common": {
+    "close": "Close",
+    "switchLanguage": "Switch language",
+    "vi": "VI",
+    "en": "EN"
+  },
+  "Navbar": {
+    "mainNavAria": "Primary navigation",
+    "mobileNavAria": "Mobile navigation",
+    "resumeBtn": "CV / Resume",
+    "mobileResumeLink": "Resume / CV Page (/resume)",
+    "themeToggleAria": "Toggle Light / Dark theme",
+    "openMenuAria": "Open navigation menu",
+    "closeMenuAria": "Close menu",
+    "downloadCvBtn": "Download Original CV (PDF)",
+    "githubBtn": "GitHub ({handle})",
+    "cvDownloadFileName": "Ngo-Huu-Nam_CV.pdf"
+  },
+  "Footer": {
+    "bioSummary": "{fullName} — {role}. Specializing in React.js, Next.js, TypeScript, Angular & Enterprise Web Systems.",
+    "navHeading": "Navigation",
+    "resumeLink": "CV / Resume (/resume)",
+    "featuredProjectsHeading": "Featured Projects",
+    "copyright": "© 2020 – {year} {fullName} ({displayName}). Built with Next.js, Tailwind CSS & shadcn/ui.",
+    "githubLabel": "GitHub",
+    "downloadPdfLabel": "Download PDF CV"
+  },
+  "Hero": {
+    "roleStackBadge": "{role} · React · Next.js · TypeScript · Angular",
+    "greeting": "Hi, I'm {fullName} ({displayName})",
+    "primaryCta": "View Projects & Architecture",
+    "secondaryCta": "View CV (/resume)",
+    "downloadPdfCta": "Download PDF",
+    "githubAria": "GitHub Profile"
+  },
+  "Experience": {
+    "eyebrow": "Career Chronicle",
+    "title": "Work & Engineering Experience",
+    "description": "Track record delivering B2B web platforms, enterprise CMS portals, SEO-driven SSR sites, and GIS map applications from FPT University to production systems.",
+    "viewFullCv": "View Full Resume",
+    "currentBadge": "Current",
+    "viewArchitecture": "View system architecture"
+  },
+  "Projects": {
+    "eyebrow": "Case Studies & System Design",
+    "title": "Featured Projects & System Architecture",
+    "description": "Each project highlights my personal ownership in base frontend architecture, data synchronization flows, and practical engineering trade-offs. Click any card for the full architecture blueprint.",
+    "tabFeatured": "Featured ({count})",
+    "tabAll": "All Projects ({count})",
+    "teamCount": "Team {count}",
+    "archPrefix": "Architecture: {badge}",
+    "roleLabel": "Role:",
+    "viewDetailCta": "Case Study & Architecture",
+    "liveBtn": "Live",
+    "sourceBtn": "Source"
+  },
+  "VisualPreview": {
+    "workspaceSuffix": ".app/workspace",
+    "syncedStatus": "● Synced",
+    "viewportCacheBadge": "Viewport Cache Active",
+    "readyStatus": "Ready",
+    "reduxBadge": "Redux Toolkit",
+    "crudBadge": "Modular CRUD",
+    "mapGis": {
+      "searchPlaceholder": "Akiya · Chiyoda-ku",
+      "sdkLabel": "Zenrin SDK v3",
+      "primaryPin": "35.6895°N",
+      "secondaryPin": "AK-219",
+      "items": [
+        { "code": "AK-104", "status": "Vacant · 84m²", "active": true },
+        { "code": "AK-219", "status": "Inspected · 112m²", "active": false },
+        { "code": "AK-305", "status": "Pending · 65m²", "active": false }
+      ]
+    },
+    "rentalMap": {
+      "searchPlaceholder": "Hanoi Equipment Hub",
+      "sdkLabel": "Google Maps SDK",
+      "primaryPin": "Depot #01",
+      "secondaryPin": "Depot #02",
+      "items": [
+        { "code": "EQ-Crane 02", "status": "Available · Cau Giay", "active": true },
+        { "code": "EQ-Gen 15kW", "status": "Rented · Hoa Lac", "active": false },
+        { "code": "EQ-Lift S4", "status": "Available · My Dinh", "active": false }
+      ]
+    },
+    "docEngine": {
+      "headerLabel": "ACCEPTANCE PERIODS",
+      "periodTag": "Q2/2025",
+      "docExt": ".DOCX",
+      "docTitle": "Online Acceptance Minutes",
+      "exportBtn": "Export docx.js",
+      "rows": [
+        { "partner": "Northern Infra Partner", "state": "Verified", "ok": true },
+        { "partner": "IBC Digital Partner", "state": "Ready to export", "ok": true },
+        { "partner": "Region 2 Operations", "state": "In review", "ok": false }
+      ]
+    }
+  },
+  "Skills": {
+    "eyebrow": "Capabilities & Toolchain",
+    "title": "Core Competencies & Tech Stack",
+    "description": "Organized into 4 engineering pillars enabling end-to-end frontend delivery: from base architecture and accessible UI systems to GIS spatial data synchronization.",
+    "coreSkillAria": "Core skill"
+  },
+  "Contact": {
+    "eyebrow": "Get In Touch",
+    "title": "Let's Connect & Collaborate",
+    "description": "Open to Frontend Engineer roles (React / Next.js / Angular), UI architecture discussions, and new product collaborations.",
+    "directCardTitle": "Direct Contact Channels",
+    "directCardDesc": "Fast response via Email or Phone during business hours.",
+    "emailLabel": "Email",
+    "copyEmailAria": "Copy email address",
+    "phoneLabel": "Phone / Zalo",
+    "locationLabel": "Location",
+    "formCardTitle": "Send a Quick Message",
+    "formCardDesc": "Fill out the form below to send a message directly to my inbox.",
+    "nameLabel": "Full Name",
+    "namePlaceholder": "Jane Doe / Tech Recruiter",
+    "emailInputLabel": "Contact Email",
+    "emailPlaceholder": "hr@company.com",
+    "messageLabel": "Message",
+    "messagePlaceholder": "Hi Nam, we'd love to discuss a Frontend Engineer opportunity with you...",
+    "submitBtn": "Send Message to NamNH",
+    "submittingBtn": "Sending...",
+    "toastCopiedTitle": "Email copied to clipboard",
+    "toastSuccessTitle": "Message prepared for Ngo Huu Nam!",
+    "toastSuccessDesc": "Your mail client will open to send directly to my inbox.",
+    "toastErrorTitle": "Invalid form input",
+    "mailtoSubject": "[Portfolio Contact] Message from {name}",
+    "mailtoBody": "Hello Ngo Huu Nam,\n\nName: {name}\nEmail: {email}\n\nMessage:\n{messages}",
+    "validation": {
+      "nameMin": "Please enter your name (at least 2 characters)",
+      "emailInvalid": "Please enter a valid email address",
+      "messageMin": "Message should be at least 10 characters long",
+      "formInvalid": "Please double-check your form fields.",
+      "formSuccess": "Message validated successfully!"
+    }
+  },
+  "Resume": {
+    "metaTitle": "Resume / CV — Ngo Huu Nam",
+    "metaDescription": "Detailed Resume of Ngo Huu Nam (Frontend Engineer) — Production experience, technical skills, FPT University education, and system architecture highlights.",
+    "backHome": "Back to Home",
+    "printPdf": "Print / Export PDF (A4)",
+    "downloadOriginalPdf": "Download Original CV (PDF)",
+    "roleSubtitle": "{role} (React.js · Next.js · TypeScript · Angular)",
+    "birthAndLocation": "DOB: {birthDate} · Location: {location}",
+    "githubDisplay": "github.com/devnamnh2k2",
+    "summaryHeading": "Career Objective & Summary",
+    "skillsHeading": "Technical Skills",
+    "experienceHeading": "Work & Production Project Experience",
+    "techLabel": "Tech stack:",
+    "projectsHeading": "Project Portfolio & System Architecture ({count} projects)",
+    "teamAndRole": "· Team {teamSize} · {role}",
+    "archHighlight": "Architecture highlight: {badge}",
+    "educationHeading": "Education",
+    "gpaLabel": "GPA: {gpa}",
+    "languagesHeading": "Languages",
+    "activitiesHeading": "Activities & Interests",
+    "interestsLabel": "Interests:"
+  },
+  "ProjectDetail": {
+    "notFoundMetaTitle": "Project Not Found",
+    "metaTitle": "{shortTitle} — System Architecture & Case Study",
+    "backToList": "Back to Projects",
+    "liveWebsiteBtn": "Visit Live Website",
+    "defaultRepoLabel": "Source Code",
+    "clientLabel": "Client / Organization",
+    "periodLabel": "Timeline",
+    "teamSizeLabel": "Team Size",
+    "teamMembersCount": "{count} members",
+    "roleLabel": "Personal Role",
+    "contextEyebrow": "Context & Strategy",
+    "problemSolutionHeading": "Problem & Engineering Solution",
+    "problemCardTitle": "The Problem",
+    "solutionCardTitle": "The Solution",
+    "archEyebrow": "System Architecture Blueprint",
+    "archHeading": "System Architecture & Data Flow",
+    "layersDiagramTitle": "Layered Architecture Diagram ({count} Layers)",
+    "dataLifecycleHeading": "Request & Data Synchronization Lifecycle",
+    "personalRoleTitle": "Personal Role & Responsibilities",
+    "techStackTitle": "Technology Stack",
+    "challengesTitle": "Technical Challenges & Resolutions",
+    "issuePrefix": "Challenge:",
+    "resolutionPrefix": "Solution:",
+    "outcomesTitle": "Key Outcomes & Impact",
+    "nextNavAria": "Adjacent project navigation",
+    "prevProject": "Previous Project",
+    "allProjectsBtn": "All Projects",
+    "nextProject": "Next Project"
+  },
+  "NotFound": {
+    "code": "404 — Page Not Found",
+    "title": "The project or page you requested does not exist",
+    "description": "The URL may have changed. Return to the home page to browse projects or view my online resume.",
+    "backHome": "Back to Home",
+    "viewResume": "View CV (/resume)"
+  },
+  "Portfolio": {
+    "personal": {
+      "fullName": "Ngo Huu Nam",
+      "displayName": "NamNH",
+      "brand": "<NamNH />",
+      "role": "Frontend Engineer",
+      "headline": "Crafting modern web applications with clean architecture & smooth user experiences.",
+      "subheadline": "Frontend Engineer specializing in React.js, Next.js, TypeScript & Angular — focused on performance optimization, GIS map integration, and enterprise web portals.",
+      "shortBio": "Software Engineering graduate from FPT University with hands-on experience delivering B2B/Enterprise applications for Japanese clients (WillSmart), MobiFone, and Teracom Solution. I focus on reusable component architecture, predictable state management, Core Web Vitals, and responsive UX across all devices.",
+      "mission": "Bridging the gap between Design & Software Engineering: where clean system architecture meets refined user experience.",
+      "motto": "Keep moving, don't settle.",
+      "birthDate": "01/10/2002",
+      "gender": "Male",
+      "location": "Hanoi, Vietnam",
+      "email": "ngohuunam2002@gmail.com",
+      "phone": "0327 033 756",
+      "phoneHref": "+84327033756",
+      "website": "https://www.webgiare.xyz",
+      "availability": "Open to new opportunities",
+      "yearsOfExperience": "2+ yrs",
+      "cvPdfPath": "/cv/Ngo-Huu-Nam_CV.pdf",
+      "codeCard": {
+        "fileName": "namnh.config.ts",
+        "lines": [
+          { "key": "engineer", "value": "\"Ngo Huu Nam\"" },
+          { "key": "focus", "value": "[\"React\", \"Next.js\", \"TypeScript\"]" },
+          { "key": "domain", "value": "\"Enterprise UI & GIS Maps\"" },
+          { "key": "location", "value": "\"Hanoi, VN\"" }
+        ]
+      }
+    },
+    "navigation": {
+      "homeAnchors": [
+        { "id": "hero", "label": "About", "href": "/#hero" },
+        { "id": "experience", "label": "Experience", "href": "/#experience" },
+        { "id": "projects", "label": "Projects & Arch", "href": "/#projects" },
+        { "id": "skills", "label": "Skills", "href": "/#skills" },
+        { "id": "contact", "label": "Contact", "href": "/#contact" }
+      ],
+      "routes": [
+        { "label": "CV / Resume", "href": "/resume" }
+      ]
+    },
+    "socials": [
+      {
+        "id": "github",
+        "label": "GitHub",
+        "url": "https://github.com/devnamnh2k2",
+        "handle": "@devnamnh2k2"
+      },
+      {
+        "id": "website",
+        "label": "Legacy Portfolio",
+        "url": "https://www.webgiare.xyz/",
+        "handle": "webgiare.xyz"
+      },
+      {
+        "id": "teracom",
+        "label": "Live Product",
+        "url": "https://teracom-solution.vn/vi/",
+        "handle": "teracom-solution.vn"
+      },
+      {
+        "id": "email",
+        "label": "Email",
+        "url": "mailto:ngohuunam2002@gmail.com",
+        "handle": "ngohuunam2002@gmail.com"
+      }
+    ],
+    "stats": [
+      { "value": "6+", "label": "Delivered production & capstone projects" },
+      { "value": "2+ yrs", "label": "Hands-on Web Frontend development" },
+      { "value": "3 domains", "label": "Japan GIS · Telecom B2B · Corporate SSR" },
+      { "value": "95+", "label": "Target Core Web Vitals & SEO score" }
+    ],
+    "experiences": [
+      {
+        "id": "exp-willsmart",
+        "role": "Frontend Developer",
+        "company": "WillSmart Project (Japan Market)",
+        "projectContext": "GIS Real Estate & Vacant House (Akiya) Management Platform",
+        "employmentType": "Full-time Project",
+        "period": "06/2025 – Present",
+        "startDate": "06/2025",
+        "endDate": "Present",
+        "current": true,
+        "location": "Hanoi, Vietnam",
+        "summary": "Owning Frontend base architecture and Japanese GIS map integration for district-level real estate and vacant house management.",
+        "achievements": [
+          "Architected the entire base frontend codebase using React.js, Vite, TypeScript, and a unified shadcn/ui + Tailwind CSS design system.",
+          "Integrated Zenrin Map API (Japanese domestic GIS engine) supporting marker layers, district boundaries, property popups, and viewport-based synchronization.",
+          "Optimized spatial data fetching, caching, and multi-criteria filtering with TanStack Query (React Query), minimizing UI re-renders during continuous map panning."
+        ],
+        "techStack": ["React.js", "Vite", "TypeScript", "shadcn/ui", "Tailwind CSS", "TanStack Query", "Zenrin Map API"],
+        "relatedProjectId": "willsmart-japan-gis"
+      },
+      {
+        "id": "exp-mobifone-ibc",
+        "role": "Frontend Developer",
+        "company": "MobiFone IBC System",
+        "projectContext": "Partner Acceptance Period & Online Minutes Platform",
+        "employmentType": "Enterprise Project",
+        "period": "03/2025 – 05/2025",
+        "startDate": "03/2025",
+        "endDate": "05/2025",
+        "location": "Hanoi, Vietnam",
+        "summary": "Built a B2B web platform digitizing partner acceptance workflows and automated browser-side Word document generation.",
+        "achievements": [
+          "Designed the base frontend architecture (modular routing, form validation, reusable data tables & filters) for a 4-member engineering team.",
+          "Implemented an instant client-side Word (.docx) acceptance minutes generator using docx.js, eliminating manual document formatting.",
+          "Standardized clean, accessible enterprise UI workflows with shadcn/ui and Tailwind CSS."
+        ],
+        "techStack": ["React.js", "Vite", "TypeScript", "shadcn/ui", "Tailwind CSS", "docx.js", "RESTful API"],
+        "relatedProjectId": "mobifone-ibc-system"
+      },
+      {
+        "id": "exp-teracom",
+        "role": "Frontend Developer",
+        "company": "Teracom Solution",
+        "projectContext": "Multilingual Corporate Website & Landing Page",
+        "employmentType": "Full-time",
+        "period": "01/2025 – 03/2025",
+        "startDate": "01/2025",
+        "endDate": "03/2025",
+        "location": "Hanoi, Vietnam",
+        "summary": "Developed and optimized Teracom Solution's official corporate website focusing on technical SEO and multi-device responsiveness.",
+        "achievements": [
+          "Built responsive layouts across Mobile, Tablet, and Desktop using Next.js, Tailwind CSS, and Swiper.js.",
+          "Optimized Technical SEO (Server-Side Rendering, semantic HTML, meta tags, WebP assets, and fast initial load).",
+          "Integrated RESTful APIs for dynamic corporate content and resolved cross-browser rendering issues on iOS Safari and Android."
+        ],
+        "techStack": ["Next.js", "Tailwind CSS", "Swiper.js", "RESTful API", "Technical SEO"],
+        "relatedProjectId": "teracom-solution"
+      },
+      {
+        "id": "exp-mobifone-cms",
+        "role": "Frontend Developer",
+        "company": "MobiFone CMS-MLMB",
+        "projectContext": "Enterprise Content, Document & Highlights Management Portal",
+        "employmentType": "Enterprise Project",
+        "period": "09/2024 – 01/2025",
+        "startDate": "09/2024",
+        "endDate": "01/2025",
+        "location": "Hanoi, Vietnam",
+        "summary": "Developed an internal CMS backoffice for managing articles, documents, highlights, and approval requests.",
+        "achievements": [
+          "Set up base project architecture (component hierarchy, routing, state management, and HTTP interceptors).",
+          "Delivered full CRUD modules for Articles, Documents, Highlights, and Request workflows.",
+          "Combined Ant Design and Tailwind CSS for high-density data tables, advanced filters, and editorial forms."
+        ],
+        "techStack": ["React.js", "Vite", "Tailwind CSS", "Ant Design", "RESTful API"],
+        "relatedProjectId": "mobifone-cms-mlmb"
+      },
+      {
+        "id": "exp-academic-projects",
+        "role": "Frontend Developer (Team Lead UI)",
+        "company": "FPT University — ERMS & BestCV Projects",
+        "projectContext": "Capstone Project (ERMS) & Specialized Project (BestCV)",
+        "employmentType": "Capstone & Academic",
+        "period": "01/2024 – 12/2024",
+        "startDate": "01/2024",
+        "endDate": "12/2024",
+        "location": "Hanoi, Vietnam",
+        "summary": "Led base frontend architecture across two 4–5 member team systems built in Angular 17 and React.js.",
+        "achievements": [
+          "ERMS (09/2024 – 12/2024): Built an equipment rental platform with Angular 17 + NG-ZORRO + Tailwind CSS, featuring interactive Google Maps equipment location tracking and order CRUD.",
+          "BestCV (01/2024 – 03/2024): Built a multi-stakeholder recruitment portal using React.js, Vite, Redux Toolkit, and Ant Design."
+        ],
+        "techStack": ["Angular 17", "React.js", "Redux Toolkit", "NG-ZORRO", "Google Maps API", "Ant Design"],
+        "relatedProjectId": "erms-equipment-rental"
+      }
+    ],
+    "projects": [
+      {
+        "id": "willsmart-japan-gis",
+        "title": "WillSmart — Japan Real Estate & Vacant House (Akiya) GIS Platform",
+        "shortTitle": "WillSmart GIS Japan",
+        "tagline": "Managing district-level vacant houses (Akiya) and cadastral GIS maps in Japan using Zenrin Map API.",
+        "category": "Enterprise GIS",
+        "clientOrOrg": "WillSmart (Japan Market)",
+        "period": "06/2025 – Present",
+        "status": "Production / Ongoing",
+        "teamSize": 3,
+        "role": "Frontend Developer (Base Architecture & GIS Integration)",
+        "featured": true,
+        "accentColor": "from-sky-500/20 via-cyan-500/10 to-transparent",
+        "overview": "WillSmart is a specialized web application enabling Japanese municipal teams and operators to survey, track, and manage real estate and vacant houses (Akiya) across administrative districts.",
+        "problemStatement": "District property and vacant house records were fragmented across spreadsheets, requiring accurate visual lookup on domestic Japanese maps (Zenrin) paired with multi-attribute filters without browser frame drops.",
+        "solutionOverview": "Engineered a modular SPA with React + Vite + shadcn/ui that isolates the imperative Zenrin Map SDK from React's declarative render tree while synchronizing spatial queries via TanStack Query.",
+        "architecture": {
+          "badge": "GIS Viewport Sync + TanStack Query Cache",
+          "summary": "Decoupled React UI state, Server-State Spatial Cache (React Query), and Imperative Map Adapter (Zenrin SDK) to maintain smooth 60fps map panning.",
+          "nodes": [
+            {
+              "id": "ui-shell",
+              "layer": "Presentation Layer",
+              "title": "shadcn/ui Workspace & Split Inspector",
+              "tech": ["React.js", "TypeScript", "shadcn/ui", "Tailwind CSS"],
+              "description": "Split-pane workspace combining multi-criteria search tables, property inspection drawers, and an interactive map canvas."
+            },
+            {
+              "id": "map-bridge",
+              "layer": "GIS Adapter Layer",
+              "title": "Zenrin Map Imperative Bridge",
+              "tech": ["Zenrin Map API", "Custom Hooks", "Debounced Viewport"],
+              "description": "Ref-isolated Zenrin SDK adapter managing marker lifecycles, district polygons, and pan/zoom events without full-page React re-renders."
+            },
+            {
+              "id": "state-cache",
+              "layer": "Server-State & Sync",
+              "title": "Query Key Spatial Caching",
+              "tech": ["TanStack Query", "REST Client"],
+              "description": "Spatial query keys indexed by filter state and viewport bounds with stale-while-revalidate caching and hover prefetching."
+            },
+            {
+              "id": "api-backend",
+              "layer": "Backend & Spatial Data",
+              "title": "Property & District Geo APIs",
+              "tech": ["RESTful API", "GeoJSON / Coordinate Mapping"],
+              "description": "Serves vacant house status, inspection history, ownership metadata, and Japanese coordinate projections."
+            }
+          ],
+          "dataFlow": [
+            "User updates property filters or pans/zooms the Zenrin map viewport.",
+            "Custom viewport hook debounces coordinates (300ms) and syncs query parameters.",
+            "TanStack Query serves cached spatial results immediately while revalidating fresh records in the background.",
+            "GIS Adapter diffs active property IDs to update canvas markers and highlight the selected property drawer."
+          ]
+        },
+        "responsibilities": [
+          "Initialized the standardized base codebase: feature-based folder structure, strict TypeScript, path aliases, and shadcn/ui design tokens.",
+          "Researched Japanese SDK documentation and integrated Zenrin Map API directly into the React workflow.",
+          "Built two-way synchronization between property tables and interactive GIS map markers.",
+          "Configured API client architecture, spatial caching, and loading/error states with TanStack Query."
+        ],
+        "challenges": [
+          {
+            "title": "Bridging Imperative Map SDK Lifecycles with React Declarative Rendering",
+            "problem": "Zenrin Map API mutates DOM/Canvas directly; tying it naively to React state caused map re-initialization and marker flicker on filter changes.",
+            "solution": "Created a ref-backed MapController adapter that persists the map instance and performs ID-based diffing on markers."
+          },
+          {
+            "title": "Preventing API Floods During Continuous Map Panning",
+            "problem": "Rapid drag and zoom gestures emit dozens of viewport events per second, risking network congestion and stale response race conditions.",
+            "solution": "Combined 300ms debounced bounding boxes with TanStack Query's AbortSignal cancellation to abort in-flight stale requests."
+          }
+        ],
+        "metrics": [
+          {
+            "value": "60 FPS",
+            "label": "Smooth Map Interaction",
+            "detail": "Isolated canvas marker updates from main React UI tree"
+          },
+          {
+            "value": "3 Devs",
+            "label": "Lean Engineering Team",
+            "detail": "Clean base architecture enabled parallel feature delivery"
+          },
+          {
+            "value": "~45%",
+            "label": "Fewer Redundant Requests",
+            "detail": "Achieved via spatial query caching & debounced bounds"
+          }
+        ],
+        "techStack": ["React.js", "Vite", "TypeScript", "shadcn/ui", "Tailwind CSS", "TanStack Query", "Zenrin Map API"],
+        "links": {},
+        "screens": [
+          {
+            "title": "Zenrin GIS Map & Vacant House (Akiya) Inspector",
+            "caption": "Real-time split-view synchronizing property records with district coordinates.",
+            "type": "map-gis",
+            "highlights": ["Zenrin Map Layers", "Spatial Filter Sync", "Property Detail Drawer"]
+          }
+        ]
+      },
+      {
+        "id": "mobifone-ibc-system",
+        "title": "MobiFone IBC System — Partner Acceptance & Online Minutes Platform",
+        "shortTitle": "MobiFone IBC System",
+        "tagline": "Digitizing partner acceptance periods and generating standardized Word (.docx) minutes directly in the browser.",
+        "category": "B2B Workflow",
+        "clientOrOrg": "MobiFone IBC Project",
+        "period": "03/2025 – 05/2025",
+        "status": "Delivered",
+        "teamSize": 4,
+        "role": "Frontend Developer (Base Architecture & Document Engine)",
+        "featured": true,
+        "accentColor": "from-blue-600/20 via-indigo-500/10 to-transparent",
+        "overview": "MobiFone IBC System centralizes partner acceptance period tracking, reconciliation workflows, and instant online minutes generation for multi-party stakeholders.",
+        "problemStatement": "Manual reconciliation and Word minutes drafting across disconnected files caused formatting inconsistencies, data entry errors, and slow approval turnarounds.",
+        "solutionOverview": "Built a centralized React + Vite + shadcn/ui web application featuring a browser-side docx.js compiler that transforms validated acceptance records into print-ready .docx files.",
+        "architecture": {
+          "badge": "Client-Side DOCX Generation + Modular Form Engine",
+          "summary": "Combines multi-step schema-validated reconciliation forms with a client-side DOCX compilation engine for zero-latency document export.",
+          "nodes": [
+            {
+              "id": "workspace-ui",
+              "layer": "UI & Workflow Layer",
+              "title": "Acceptance Period Dashboard & Tables",
+              "tech": ["React.js", "shadcn/ui", "Tailwind CSS"],
+              "description": "Partner status tables, acceptance period filters, and detailed reconciliation modals."
+            },
+            {
+              "id": "validation-layer",
+              "layer": "Domain Validation",
+              "title": "Schema-Driven Acceptance Forms",
+              "tech": ["TypeScript", "Form State & Validators"],
+              "description": "Validates period ranges, reconciliation figures, stakeholder representatives, and sign-off prerequisites."
+            },
+            {
+              "id": "docx-engine",
+              "layer": "Document Engine",
+              "title": "Browser DOCX Compiler",
+              "tech": ["docx.js", "Template Builders"],
+              "description": "Maps structured acceptance JSON into A4 Word tables, administrative headers, and multi-party signature blocks."
+            },
+            {
+              "id": "rest-service",
+              "layer": "Integration Layer",
+              "title": "Partner & Acceptance REST API",
+              "tech": ["RESTful API", "Auth & Role Guards"],
+              "description": "Synchronizes acceptance records, audit trails, and role-based permissions."
+            }
+          ],
+          "dataFlow": [
+            "Operator selects a partner and acceptance period from the workspace dashboard.",
+            "System loads reconciliation records and validates business constraints.",
+            "Upon confirmation, normalized JSON is passed to the client-side docx.js template builder.",
+            "Browser immediately outputs a compliant .docx file ready for stakeholder download and sign-off."
+          ]
+        },
+        "responsibilities": [
+          "Built the foundational frontend codebase shared across a 4-developer team.",
+          "Created reusable accessible UI primitives using shadcn/ui and Tailwind CSS.",
+          "Engineered the online minutes builder and automated .docx export engine with docx.js.",
+          "Collaborated with backend engineers on REST API contracts for acceptance workflows."
+        ],
+        "challenges": [
+          {
+            "title": "Preserving Complex Administrative Word Layouts Across MS Word Versions",
+            "problem": "Acceptance minutes required nested data tables, strict A4 margins, and multi-column signature blocks that easily broke with variable-length content.",
+            "solution": "Built deterministic DXA-width dynamic table builders and page-break guards in docx.js."
+          }
+        ],
+        "metrics": [
+          {
+            "value": "< 1 sec",
+            "label": "Document Export Speed",
+            "detail": "Compiled directly in-browser with zero server render queue"
+          },
+          {
+            "value": "4 Devs",
+            "label": "Shared Modular Base",
+            "detail": "Feature-sliced structure minimized merge conflicts"
+          },
+          {
+            "value": "100%",
+            "label": "Template Compliance",
+            "detail": "Eliminated manual Word formatting discrepancies"
+          }
+        ],
+        "techStack": ["React.js", "Vite", "TypeScript", "shadcn/ui", "Tailwind CSS", "docx.js", "RESTful API"],
+        "links": {},
+        "screens": [
+          {
+            "title": "Acceptance Period Dashboard & Instant DOCX Compiler",
+            "caption": "Partner reconciliation tracking paired with one-click online minutes export.",
+            "type": "doc-engine",
+            "highlights": ["Acceptance Timeline", "Instant .DOCX Export", "Stakeholder Sign-off"]
+          }
+        ]
+      },
+      {
+        "id": "teracom-solution",
+        "title": "Teracom Solution — Corporate Website & Digital Presence",
+        "shortTitle": "Teracom Solution Web",
+        "tagline": "SSR-powered corporate technology website engineered for fast load times and Technical SEO.",
+        "category": "Corporate SSR",
+        "clientOrOrg": "Teracom Solution Co., Ltd",
+        "period": "01/2025 – 03/2025",
+        "status": "Live Production",
+        "teamSize": 2,
+        "role": "Frontend Developer (UI Engineering, Responsive & SEO)",
+        "featured": true,
+        "accentColor": "from-emerald-500/20 via-teal-500/10 to-transparent",
+        "overview": "Official corporate website presenting Teracom Solution's software engineering services, enterprise solutions, company culture, and news.",
+        "problemStatement": "Needed a polished multi-device brand showcase with smooth touch carousels while achieving strong search engine indexing and fast mobile First Contentful Paint.",
+        "solutionOverview": "Leveraged Next.js Server-Side Rendering (SSR) with Tailwind CSS and carefully hydrated Swiper.js carousels for full HTML indexability and crisp responsiveness.",
+        "architecture": {
+          "badge": "Next.js SSR + Core Web Vitals & SEO Pipeline",
+          "summary": "Pairs Server Components for semantic search-friendly HTML with lightweight client interactive sliders.",
+          "nodes": [
+            {
+              "id": "ssr-pages",
+              "layer": "Rendering Layer",
+              "title": "Next.js Server-Side & Metadata Engine",
+              "tech": ["Next.js", "Semantic HTML5", "OpenGraph / Meta"],
+              "description": "Pre-renders semantic HTML on the server with dynamic SEO metadata per route and locale."
+            },
+            {
+              "id": "responsive-ui",
+              "layer": "UI & Motion Layer",
+              "title": "Multi-Device Responsive Sections",
+              "tech": ["Tailwind CSS", "CSS3", "Swiper.js"],
+              "description": "Mobile-first responsive grids, touch-friendly carousels, and WebP optimization via next/image."
+            },
+            {
+              "id": "cms-api",
+              "layer": "Content Integration",
+              "title": "RESTful Content & Contact APIs",
+              "tech": ["RESTful API", "Server Fetch Caching"],
+              "description": "Integrates dynamic articles, service showcases, and B2B inquiry forms."
+            }
+          ],
+          "dataFlow": [
+            "Incoming request to `/vi/` is rendered on the Next.js server with content fetched from RESTful APIs.",
+            "Complete semantic HTML and OpenGraph metadata arrive immediately for fast FCP and crawler indexing.",
+            "Interactive Swiper carousels hydrate cleanly on the client with smooth iOS/Android touch gestures."
+          ]
+        },
+        "responsibilities": [
+          "Implemented pixel-accurate responsive UI components across Mobile, Tablet, and Desktop viewports.",
+          "Audited and resolved cross-browser layout bugs and optimized Technical SEO fundamentals.",
+          "Integrated RESTful APIs across corporate service and news sections."
+        ],
+        "challenges": [
+          {
+            "title": "Balancing Media-Rich Carousels with Mobile LCP & CLS",
+            "problem": "High-resolution hero banners and Swiper sliders risked layout shifts (CLS) and delayed LCP on mobile connections.",
+            "solution": "Reserved deterministic CSS aspect-ratio boxes prior to hydration and prioritized WebP hero image preloading."
+          }
+        ],
+        "metrics": [
+          {
+            "value": "Live",
+            "label": "In Production",
+            "detail": "Publicly accessible at teracom-solution.vn/vi/"
+          },
+          {
+            "value": "100%",
+            "label": "Multi-Device Ready",
+            "detail": "Verified across iOS Safari, Android Chrome & Desktop"
+          },
+          {
+            "value": "SEO Ready",
+            "label": "Clean SSR Markup",
+            "detail": "Semantic heading hierarchy & optimized social metadata"
+          }
+        ],
+        "techStack": ["Next.js", "Tailwind CSS", "CSS3", "Swiper.js", "RESTful API", "SEO Optimization"],
+        "links": {
+          "live": "https://teracom-solution.vn/vi/"
+        },
+        "screens": [
+          {
+            "title": "Teracom Solution Homepage (teracom-solution.vn)",
+            "caption": "Modern responsive corporate interface optimized for Technical SEO and fast load performance.",
+            "type": "ssr-landing",
+            "highlights": ["Next.js SSR", "Responsive Touch Slider", "Technical SEO Ready"]
+          }
+        ]
+      },
+      {
+        "id": "mobifone-cms-mlmb",
+        "title": "MobiFone CMS-MLMB — Enterprise Content & Document Portal",
+        "shortTitle": "MobiFone CMS-MLMB",
+        "tagline": "Centralized editorial backoffice for documents, news, highlights, and internal content requests.",
+        "category": "Enterprise CMS",
+        "clientOrOrg": "MobiFone MLMB Project",
+        "period": "09/2024 – 01/2025",
+        "status": "Delivered",
+        "teamSize": 3,
+        "role": "Frontend Developer (Base Source & Core CRUD Modules)",
+        "featured": true,
+        "accentColor": "from-amber-500/20 via-orange-500/10 to-transparent",
+        "overview": "Enterprise CMS backoffice built to author, classify, approve, and publish internal documents, news articles, highlights, and operational requests.",
+        "problemStatement": "High-volume multi-format documents and news needed a responsive admin workspace with clear draft/approval states and reusable CRUD patterns.",
+        "solutionOverview": "Architected a React.js + Vite + Ant Design + Tailwind CSS SPA abstracting shared table pagination, search filters, and file upload logic.",
+        "architecture": {
+          "badge": "Modular Admin Architecture + Reusable CRUD Engine",
+          "summary": "Standardized data flow from HTTP interceptors and centralized state to configurable Ant Design tables and forms.",
+          "nodes": [
+            {
+              "id": "admin-ui",
+              "layer": "Admin UI Layer",
+              "title": "Ant Design + Tailwind Backoffice",
+              "tech": ["React.js", "Ant Design", "Tailwind CSS"],
+              "description": "High-density admin tables, multi-criteria filter bars, document repositories, and editorial modals."
+            },
+            {
+              "id": "routing-state",
+              "layer": "Application Core",
+              "title": "Protected Routing & Centralized State",
+              "tech": ["React Router", "State Management", "Custom Hooks"],
+              "description": "Manages authenticated sessions, role-guarded routes, and persistent filter state."
+            },
+            {
+              "id": "api-layer",
+              "layer": "Service Layer",
+              "title": "Typed API Services & File Upload",
+              "tech": ["RESTful API", "Multipart Upload", "Error Interceptors"],
+              "description": "Unified request/response handling for Articles, Documents, Highlights, and Requests."
+            }
+          ],
+          "dataFlow": [
+            "Editor authenticates; permission guards configure accessible CMS navigation modules.",
+            "Create/Update/Delete operations on Articles, Documents, or Requests pass through shared validation and API services.",
+            "Data tables refresh state, pagination, and toast notifications consistently."
+          ]
+        },
+        "responsibilities": [
+          "Designed and scaffolded the initial base codebase: components, UI layouts, routing, and state management.",
+          "Implemented full CRUD modules for Articles, Documents, Highlights, and Requests.",
+          "Optimized data entry ergonomics, search filtering, pagination, and loading states."
+        ],
+        "challenges": [
+          {
+            "title": "Eliminating Boilerplate Across Four Similar CRUD Modules",
+            "problem": "Articles, Documents, Highlights, and Requests shared nearly identical list/filter/pagination/modal lifecycles.",
+            "solution": "Extracted reusable table query hooks and modal form wrappers, cutting new module development time significantly."
+          }
+        ],
+        "metrics": [
+          {
+            "value": "4 Modules",
+            "label": "Unified Delivery",
+            "detail": "Articles, Documents, Highlights & Request Workflows"
+          },
+          {
+            "value": "Vite HMR",
+            "label": "Fast Dev Velocity",
+            "detail": "Clean base architecture scaled smoothly for 3 developers"
+          }
+        ],
+        "techStack": ["React.js", "Vite", "Tailwind CSS", "Ant Design", "RESTful API"],
+        "links": {},
+        "screens": [
+          {
+            "title": "CMS Content & Document Administration Workspace",
+            "caption": "Multi-module backoffice with instant filtering and structured request approval flows.",
+            "type": "cms-workflow",
+            "highlights": ["Document Repository", "News & Highlights Editor", "Request Approval Flow"]
+          }
+        ]
+      },
+      {
+        "id": "erms-equipment-rental",
+        "title": "ERMS — Equipment Rental Management System with Google Maps",
+        "shortTitle": "ERMS Equipment Rental",
+        "tagline": "Equipment catalog, rental order lifecycle, and live Google Maps depot visualization built on Angular 17.",
+        "category": "Rental & Maps",
+        "clientOrOrg": "FPT University — Capstone Project (Fall 2024)",
+        "period": "09/2024 – 12/2024",
+        "status": "Capstone Project",
+        "teamSize": 5,
+        "role": "Frontend Developer (Base Architecture, CRUD & Google Maps)",
+        "featured": true,
+        "accentColor": "from-rose-500/20 via-pink-500/10 to-transparent",
+        "overview": "ERMS (Equipment Rental Management System) is an FPT University capstone platform digitizing equipment rentals from map-based depot lookup to order fulfillment.",
+        "problemStatement": "Customers and operators lacked an intuitive way to locate available equipment at nearby depots and track rental order statuses in real time.",
+        "solutionOverview": "Built an Angular 17 frontend combining NG-ZORRO, Tailwind CSS, and interactive Google Maps equipment geolocation.",
+        "architecture": {
+          "badge": "Angular 17 Modular Architecture + Google Maps Integration",
+          "summary": "Structured around Angular 17 lazy-loaded feature routes, reactive RxJS services, and an isolated Google Maps geolocation module.",
+          "nodes": [
+            {
+              "id": "angular-shell",
+              "layer": "Frontend Framework",
+              "title": "Angular 17 Feature Modules & Lazy Routes",
+              "tech": ["Angular 17", "TypeScript", "Tailwind CSS", "NG-ZORRO"],
+              "description": "Separates customer storefront and admin portal via lazy-loaded routes to minimize initial bundle size."
+            },
+            {
+              "id": "gmap-module",
+              "layer": "Geolocation Layer",
+              "title": "Interactive Google Maps Equipment View",
+              "tech": ["Google Maps API", "Location Markers", "InfoWindows"],
+              "description": "Visualizes depot locations and equipment availability directly on Google Maps with quick booking links."
+            },
+            {
+              "id": "order-domain",
+              "layer": "State & Services",
+              "title": "Reactive Equipment & Order Services",
+              "tech": ["RxJS", "Angular HttpClient", "Interceptors"],
+              "description": "Handles equipment CRUD, rental cart validation, schedule conflict checks, and order status updates."
+            }
+          ],
+          "dataFlow": [
+            "User filters equipment by category or switches to the interactive Google Maps view.",
+            "Angular HttpClient loads geotagged equipment records and renders interactive depot markers.",
+            "Rental orders are validated via Reactive Forms and synchronized immediately with inventory state."
+          ]
+        },
+        "responsibilities": [
+          "Initialized the Angular 17 base codebase: core/shared/feature modules, routing, state services, and NG-ZORRO + Tailwind CSS theming.",
+          "Implemented full Equipment CRUD and Rental Order CRUD workflows.",
+          "Integrated interactive Google Maps equipment location lookup across the platform."
+        ],
+        "challenges": [
+          {
+            "title": "Synchronizing Equipment Filters Between Grid Tables and Google Maps in Angular",
+            "problem": "Switching rapidly between card grids, admin tables, and map views risked duplicate API calls and desynchronized filters.",
+            "solution": "Used RxJS BehaviorSubject streams with shareReplay in EquipmentService to share one reactive filtered data source."
+          }
+        ],
+        "metrics": [
+          {
+            "value": "Angular 17",
+            "label": "Multi-Framework Fluency",
+            "detail": "Demonstrated production-grade architecture beyond React/Next.js"
+          },
+          {
+            "value": "5 Members",
+            "label": "FPT Capstone Project",
+            "detail": "Delivered full rental lifecycle & defended successfully"
+          }
+        ],
+        "techStack": ["Angular 17", "TypeScript", "Tailwind CSS", "NG-ZORRO", "Google Maps API", "RxJS"],
+        "links": {
+          "repo": "https://github.com/devnamnh2k2/ERMS_Fall24",
+          "repoLabel": "GitHub Repository"
+        },
+        "screens": [
+          {
+            "title": "Google Maps Equipment Locator & Rental Order Manager",
+            "caption": "Visual equipment geolocation and order lifecycle management powered by Angular 17.",
+            "type": "rental-map",
+            "highlights": ["Google Maps Equipment View", "Equipment & Order CRUD", "Angular 17 + NG-ZORRO"]
+          }
+        ]
+      },
+      {
+        "id": "bestcv-platform",
+        "title": "BestCV — Recruitment Matching & Candidate Resume Portal",
+        "shortTitle": "BestCV Platform",
+        "tagline": "Connecting job seekers and recruiters with intuitive online CV management and job posting workflows.",
+        "category": "HR Tech",
+        "clientOrOrg": "FPT University — Software Development Project",
+        "period": "01/2024 – 03/2024",
+        "status": "Delivered",
+        "teamSize": 4,
+        "role": "Frontend Developer (Base Architecture & CV/Job Modules)",
+        "featured": false,
+        "accentColor": "from-violet-500/20 via-purple-500/10 to-transparent",
+        "overview": "BestCV serves both job seekers (building/managing CVs and applying for roles) and employers (publishing job listings and screening applicants).",
+        "problemStatement": "Required clear role separation and tailored workflows for Candidates, Recruiters, and Admins within a unified single-page application.",
+        "solutionOverview": "Built a React.js + Vite SPA using Redux Toolkit slices for predictable global state alongside Ant Design and Tailwind CSS.",
+        "architecture": {
+          "badge": "Role-Based SPA + Redux Toolkit State Slices",
+          "summary": "Domain-partitioned Redux Toolkit slices (Auth, CV, Jobs) keep multi-role application and posting flows predictable.",
+          "nodes": [
+            {
+              "id": "role-views",
+              "layer": "Multi-Role UI",
+              "title": "Candidate & Recruiter Portals",
+              "tech": ["React.js", "Ant Design", "Tailwind CSS"],
+              "description": "Job discovery and CV manager for candidates paired with job posting dashboards for recruiters."
+            },
+            {
+              "id": "redux-store",
+              "layer": "State Management",
+              "title": "Redux Toolkit Slices & Async Thunks",
+              "tech": ["Redux Toolkit", "React Router"],
+              "description": "Coordinates role authentication, saved jobs, and CV submission states."
+            },
+            {
+              "id": "backend-api",
+              "layer": "API Integration",
+              "title": "Recruitment REST Services",
+              "tech": ["RESTful API", "JWT Auth"],
+              "description": "Endpoints for CV CRUD, Job CRUD, skill/location search, and application tracking."
+            }
+          ],
+          "dataFlow": [
+            "User signs in as Candidate or Recruiter; Redux Auth Slice configures role-guarded routes.",
+            "Candidates create/update CVs and submit applications to matching jobs.",
+            "Recruiters manage job postings and review incoming candidate CVs."
+          ]
+        },
+        "responsibilities": [
+          "Scaffolded the base frontend project for a 4-member team: component structure, layouts, routing, and Redux Toolkit store.",
+          "Implemented core CRUD modules for Candidate CVs and Job Postings."
+        ],
+        "challenges": [
+          {
+            "title": "Managing Role-Based Access Across Shared Layouts",
+            "problem": "Several views shared UI chrome while exposing different actions depending on Candidate vs. Recruiter roles.",
+            "solution": "Implemented centralized RoleGuard route wrappers backed by normalized Redux auth selectors."
+          }
+        ],
+        "metrics": [
+          {
+            "value": "2 Flows",
+            "label": "Multi-Stakeholder UX",
+            "detail": "Served both Job Seekers & Candidate Seekers"
+          },
+          {
+            "value": "Redux Toolkit",
+            "label": "Predictable State",
+            "detail": "Standardized all CV & Job CRUD operations"
+          }
+        ],
+        "techStack": ["React.js", "Vite", "Redux Toolkit", "Tailwind CSS", "Ant Design"],
+        "links": {
+          "repo": "https://gitlab.com/luanduong14/sdn301m-bestcv-group6",
+          "repoLabel": "GitLab Repository"
+        },
+        "screens": [
+          {
+            "title": "BestCV Recruitment & Resume Management Portal",
+            "caption": "Role-based job discovery, CV management, and recruiter posting workflows.",
+            "type": "recruitment-portal",
+            "highlights": ["Candidate CV Manager", "Recruiter Job CRUD", "Redux Toolkit Store"]
+          }
+        ]
+      }
+    ],
+    "skillBento": [
+      {
+        "id": "frontend-core",
+        "title": "Frontend Frameworks & Core",
+        "subtitle": "Modern Web-App Foundation",
+        "description": "Proficient in React.js & Next.js (App Router, SSR/SSG) for production web apps, alongside full project delivery capability in Angular 17+ and strict TypeScript.",
+        "colSpan": "lg:col-span-2",
+        "accent": "sky",
+        "skills": [
+          { "name": "React.js", "level": "Core" },
+          { "name": "Next.js (App Router / SSR)", "level": "Core" },
+          { "name": "TypeScript", "level": "Core" },
+          { "name": "JavaScript (ES6+)", "level": "Core" },
+          { "name": "Angular 17", "level": "Production" },
+          { "name": "Vite", "level": "Core" },
+          { "name": "HTML5 / Semantic SEO", "level": "Core" }
+        ],
+        "highlights": [
+          "Base Source Architecture design for 3–5 dev teams",
+          "SSR, Dynamic Imports, Code Splitting & Core Web Vitals"
+        ]
+      },
+      {
+        "id": "ui-design-systems",
+        "title": "UI Engineering & Design Systems",
+        "subtitle": "Accessible, Responsive & Motion-Safe UI",
+        "description": "Crafting clean, accessible interfaces optimized for Mobile & Safari touch ergonomics.",
+        "colSpan": "lg:col-span-1",
+        "accent": "indigo",
+        "skills": [
+          { "name": "Tailwind CSS", "level": "Core" },
+          { "name": "shadcn/ui (Radix UI)", "level": "Core" },
+          { "name": "Ant Design / NG-ZORRO", "level": "Production" },
+          { "name": "Framer Motion", "level": "Production" },
+          { "name": "CSS3 / SCSS", "level": "Core" },
+          { "name": "Swiper.js", "level": "Production" }
+        ],
+        "highlights": [
+          "Mobile-First Responsive & Dark Mode",
+          "Respects prefers-reduced-motion & A11y"
+        ]
+      },
+      {
+        "id": "state-data-sync",
+        "title": "State Management & Data Fetching",
+        "subtitle": "Predictable State & Schema Forms",
+        "description": "Clear separation between Client-state and Server-state for snappy UX, minimal redundant requests, and strict validation.",
+        "colSpan": "lg:col-span-1",
+        "accent": "emerald",
+        "skills": [
+          { "name": "TanStack Query (React Query)", "level": "Core" },
+          { "name": "Redux Toolkit", "level": "Core" },
+          { "name": "Zustand", "level": "Production" },
+          { "name": "React Hook Form + Zod", "level": "Core" },
+          { "name": "RxJS", "level": "Familiar" },
+          { "name": "RESTful API / GraphQL", "level": "Production" }
+        ],
+        "highlights": [
+          "Caching, Debounce & Optimistic Updates",
+          "Schema-driven Form Validation"
+        ]
+      },
+      {
+        "id": "gis-backend-tooling",
+        "title": "GIS Maps, Document Engines & Backend Basics",
+        "subtitle": "Domain Integrations & Full-Stack Collaboration",
+        "description": "Hands-on integration of Japanese & global GIS map SDKs, browser-side Word compilation, and backend REST architectures.",
+        "colSpan": "lg:col-span-2",
+        "accent": "amber",
+        "skills": [
+          { "name": "Zenrin Map API (Japan GIS)", "level": "Production" },
+          { "name": "Google Maps API", "level": "Production" },
+          { "name": "docx.js (Client Word Engine)", "level": "Production" },
+          { "name": "Node.js / Express.js", "level": "Familiar" },
+          { "name": "MongoDB / MySQL", "level": "Familiar" },
+          { "name": "Git (GitHub / GitLab)", "level": "Core" }
+        ],
+        "highlights": [
+          "Spatial Viewport Synchronization",
+          "Seamless API contract alignment with Backend & QA"
+        ]
+      }
+    ],
+    "allTechMarquee": [
+      "React.js",
+      "Next.js 15",
+      "TypeScript",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "TanStack Query",
+      "Redux Toolkit",
+      "Zustand",
+      "Angular 17",
+      "Zenrin Map API",
+      "Google Maps API",
+      "Framer Motion",
+      "Ant Design",
+      "docx.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Git / GitLab"
+    ],
+    "education": [
+      {
+        "institution": "FPT University",
+        "degree": "Bachelor of Software Engineering",
+        "major": "Software Engineering",
+        "period": "10/2020 – 01/2025",
+        "gpa": "2.8 / 4.0",
+        "location": "Hanoi, Vietnam",
+        "highlights": [
+          "Completed Software Engineering curriculum with strong foundations in Software Architecture, Data Structures & Web Engineering.",
+          "Served as core Frontend Developer building base architectures for both Specialized Project (BestCV) and Capstone Project (ERMS)."
+        ]
+      }
+    ],
+    "activities": [
+      {
+        "title": "HOLA RUN — FPT University Annual Charity Marathon",
+        "organization": "FPT University Hoa Lac",
+        "period": "06/2022",
+        "description": "Participated in the annual charity run raising funds to support underprivileged children in remote areas."
+      }
+    ],
+    "languages": [
+      { "name": "Vietnamese", "proficiency": "Native" },
+      { "name": "English", "proficiency": "Technical documentation reading & written communication" }
+    ],
+    "interests": [
+      "Football",
+      "Badminton",
+      "Billiards",
+      "UI/UX & System Architecture Research"
+    ]
+  }
+}

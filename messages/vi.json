@@ -1,0 +1,1068 @@
+{
+  "Metadata": {
+    "titleDefault": "{fullName} ({displayName}) — {role}",
+    "titleTemplate": "%s | {fullName}",
+    "keywords": [
+      "Ngô Hữu Nam",
+      "NamNH",
+      "Frontend Engineer",
+      "Frontend Developer",
+      "React.js",
+      "Next.js",
+      "TypeScript",
+      "Angular 17",
+      "Portfolio"
+    ]
+  },
+  "Common": {
+    "close": "Đóng",
+    "switchLanguage": "Chuyển ngôn ngữ",
+    "vi": "VI",
+    "en": "EN"
+  },
+  "Navbar": {
+    "mainNavAria": "Điều hướng chính",
+    "mobileNavAria": "Điều hướng di động",
+    "resumeBtn": "CV / Resume",
+    "mobileResumeLink": "Trang Sơ yếu lý lịch (/resume)",
+    "themeToggleAria": "Chuyển đổi giao diện Sáng / Tối",
+    "openMenuAria": "Mở menu điều hướng",
+    "closeMenuAria": "Đóng menu",
+    "downloadCvBtn": "Tải CV gốc (PDF)",
+    "githubBtn": "GitHub ({handle})",
+    "cvDownloadFileName": "Ngo-Huu-Nam_CV.pdf"
+  },
+  "Footer": {
+    "bioSummary": "{fullName} — {role}. Chuyên sâu React.js, Next.js, TypeScript, Angular & hệ thống quản trị doanh nghiệp.",
+    "navHeading": "Điều hướng",
+    "resumeLink": "CV / Resume (/resume)",
+    "featuredProjectsHeading": "Dự án tiêu biểu",
+    "copyright": "© 2020 – {year} {fullName} ({displayName}). Phát triển với Next.js, Tailwind CSS & shadcn/ui.",
+    "githubLabel": "GitHub",
+    "downloadPdfLabel": "Tải PDF CV"
+  },
+  "Hero": {
+    "roleStackBadge": "{role} · React · Next.js · TypeScript · Angular",
+    "greeting": "Xin chào, tôi là {fullName} ({displayName})",
+    "primaryCta": "Xem dự án & Kiến trúc",
+    "secondaryCta": "Xem CV (/resume)",
+    "downloadPdfCta": "Tải PDF",
+    "githubAria": "Hồ sơ GitHub"
+  },
+  "Experience": {
+    "eyebrow": "Hành trình thực chiến",
+    "title": "Công việc & Kinh nghiệm phát triển",
+    "description": "Lộ trình triển khai các hệ thống Web B2B, CMS doanh nghiệp, Landing Page chuẩn SEO và bản đồ số GIS từ giảng đường Đại học FPT đến các dự án thực tế.",
+    "viewFullCv": "Xem bản CV đầy đủ",
+    "currentBadge": "Hiện tại",
+    "viewArchitecture": "Xem kiến trúc dự án"
+  },
+  "Projects": {
+    "eyebrow": "Case Studies & System Design",
+    "title": "Dự án tiêu biểu & Kiến trúc hệ thống",
+    "description": "Mỗi dự án nhấn mạnh vai trò cá nhân trong việc thiết kế Base Architecture, luồng đồng bộ dữ liệu và giải pháp kỹ thuật thực tế. Nhấn vào từng thẻ để xem sơ đồ kiến trúc chi tiết.",
+    "tabFeatured": "Tiêu biểu ({count})",
+    "tabAll": "Tất cả dự án ({count})",
+    "teamCount": "Team {count}",
+    "archPrefix": "Kiến trúc: {badge}",
+    "roleLabel": "Vai trò:",
+    "viewDetailCta": "Chi tiết & Sơ đồ Kiến trúc",
+    "liveBtn": "Live",
+    "sourceBtn": "Source"
+  },
+  "VisualPreview": {
+    "workspaceSuffix": ".app/workspace",
+    "syncedStatus": "● Đã đồng bộ",
+    "viewportCacheBadge": "Viewport Cache Active",
+    "readyStatus": "Sẵn sàng",
+    "reduxBadge": "Redux Toolkit",
+    "crudBadge": "Modular CRUD",
+    "mapGis": {
+      "searchPlaceholder": "Akiya · Chiyoda-ku",
+      "sdkLabel": "Zenrin SDK v3",
+      "primaryPin": "35.6895°N",
+      "secondaryPin": "AK-219",
+      "items": [
+        { "code": "AK-104", "status": "Nhà trống · 84m²", "active": true },
+        { "code": "AK-219", "status": "Đã khảo sát · 112m²", "active": false },
+        { "code": "AK-305", "status": "Chờ duyệt · 65m²", "active": false }
+      ]
+    },
+    "rentalMap": {
+      "searchPlaceholder": "Kho thiết bị Hà Nội",
+      "sdkLabel": "Google Maps SDK",
+      "primaryPin": "Kho #01",
+      "secondaryPin": "Kho #02",
+      "items": [
+        { "code": "EQ-Crane 02", "status": "Sẵn sàng · Kho Cầu Giấy", "active": true },
+        { "code": "EQ-Gen 15kW", "status": "Đang thuê · Hòa Lạc", "active": false },
+        { "code": "EQ-Lift S4", "status": "Sẵn sàng · Kho Mỹ Đình", "active": false }
+      ]
+    },
+    "docEngine": {
+      "headerLabel": "KỲ NGHIỆM THU",
+      "periodTag": "Q2/2025",
+      "docExt": ".DOCX",
+      "docTitle": "Biên bản Nghiệm thu Trực tuyến",
+      "exportBtn": "Kết xuất docx.js",
+      "rows": [
+        { "partner": "Đối tác Hạ tầng Miền Bắc", "state": "Đã đối soát", "ok": true },
+        { "partner": "Đối tác Giải pháp Số IBC", "state": "Sẵn sàng xuất", "ok": true },
+        { "partner": "Đơn vị Vận hành Khu vực 2", "state": "Đang kiểm tra", "ok": false }
+      ]
+    }
+  },
+  "Skills": {
+    "eyebrow": "Capabilities & Toolchain",
+    "title": "Năng lực bản thân & Tech Stack",
+    "description": "Tổ chức theo 4 trụ cột kỹ thuật giúp tôi xây dựng trọn vẹn ứng dụng từ kiến trúc nền tảng, giao diện chuẩn accessibility đến đồng bộ dữ liệu bản đồ số.",
+    "coreSkillAria": "Kỹ năng cốt lõi"
+  },
+  "Contact": {
+    "eyebrow": "Get In Touch",
+    "title": "Kết nối & Hợp tác",
+    "description": "Tôi luôn sẵn sàng trao đổi về cơ hội làm việc Frontend Engineer (React / Next.js / Angular), thảo luận kiến trúc giao diện hoặc cộng tác dự án mới.",
+    "directCardTitle": "Thông tin liên hệ trực tiếp",
+    "directCardDesc": "Phản hồi nhanh qua Email hoặc Điện thoại trong giờ hành chính.",
+    "emailLabel": "Email",
+    "copyEmailAria": "Sao chép email",
+    "phoneLabel": "Điện thoại / Zalo",
+    "locationLabel": "Khu vực làm việc",
+    "formCardTitle": "Gửi tin nhắn nhanh",
+    "formCardDesc": "Điền thông tin bên dưới để gửi lời nhắn trực tiếp tới hộp thư của tôi.",
+    "nameLabel": "Họ và tên",
+    "namePlaceholder": "Nguyễn Văn A / HR Company",
+    "emailInputLabel": "Email liên hệ",
+    "emailPlaceholder": "hr@company.com",
+    "messageLabel": "Nội dung trao đổi",
+    "messagePlaceholder": "Xin chào Nam, chúng tôi muốn trao đổi với bạn về vị trí Frontend Engineer...",
+    "submitBtn": "Gửi tin nhắn cho NamNH",
+    "submittingBtn": "Đang xử lý...",
+    "toastCopiedTitle": "Đã sao chép địa chỉ Email",
+    "toastSuccessTitle": "Đã chuẩn bị lời nhắn tới Ngô Hữu Nam!",
+    "toastSuccessDesc": "Ứng dụng Email sẽ mở để bạn gửi trực tiếp tới hộp thư cá nhân.",
+    "toastErrorTitle": "Thông tin chưa hợp lệ",
+    "mailtoSubject": "[Portfolio Contact] Lời nhắn từ {name}",
+    "mailtoBody": "Xin chào Ngô Hữu Nam,\n\nHọ tên: {name}\nEmail liên hệ: {email}\n\nNội dung:\n{messages}",
+    "validation": {
+      "nameMin": "Vui lòng nhập họ tên (tối thiểu 2 ký tự)",
+      "emailInvalid": "Vui lòng nhập địa chỉ email hợp lệ",
+      "messageMin": "Nội dung tin nhắn nên có ít nhất 10 ký tự",
+      "formInvalid": "Vui lòng kiểm tra lại thông tin biểu mẫu.",
+      "formSuccess": "Đã ghi nhận lời nhắn thành công!"
+    }
+  },
+  "Resume": {
+    "metaTitle": "CV / Sơ yếu lý lịch — Ngô Hữu Nam",
+    "metaDescription": "Sơ yếu lý lịch chi tiết của Ngô Hữu Nam (Frontend Engineer) — Kinh nghiệm dự án, kỹ năng kỹ thuật, học vấn Đại học FPT và kiến trúc hệ thống.",
+    "backHome": "Quay lại Trang chủ",
+    "printPdf": "In / Xuất PDF (A4)",
+    "downloadOriginalPdf": "Tải file CV gốc (PDF)",
+    "roleSubtitle": "{role} (React.js · Next.js · TypeScript · Angular)",
+    "birthAndLocation": "Ngày sinh: {birthDate} · Khu vực: {location}",
+    "githubDisplay": "github.com/devnamnh2k2",
+    "summaryHeading": "Mục tiêu & Tóm tắt Năng lực",
+    "skillsHeading": "Kỹ năng Chuyên môn",
+    "experienceHeading": "Kinh nghiệm Làm việc & Dự án Thực tế",
+    "techLabel": "Công nghệ:",
+    "projectsHeading": "Danh mục Dự án & Kiến trúc Hệ thống ({count} dự án)",
+    "teamAndRole": "· Team {teamSize} · {role}",
+    "archHighlight": "Điểm nhấn kiến trúc: {badge}",
+    "educationHeading": "Học vấn",
+    "gpaLabel": "GPA: {gpa}",
+    "languagesHeading": "Ngoại ngữ",
+    "activitiesHeading": "Hoạt động & Sở thích",
+    "interestsLabel": "Sở thích:"
+  },
+  "ProjectDetail": {
+    "notFoundMetaTitle": "Không tìm thấy dự án",
+    "metaTitle": "{shortTitle} — Kiến trúc & Chi tiết Dự án",
+    "backToList": "Quay lại Danh sách Dự án",
+    "liveWebsiteBtn": "Xem Website Live",
+    "defaultRepoLabel": "Mã nguồn",
+    "clientLabel": "Khách hàng / Tổ chức",
+    "periodLabel": "Thời gian triển khai",
+    "teamSizeLabel": "Quy mô đội ngũ",
+    "teamMembersCount": "{count} thành viên",
+    "roleLabel": "Vai trò đảm nhiệm",
+    "contextEyebrow": "Context & Strategy",
+    "problemSolutionHeading": "Bài toán & Giải pháp Kỹ thuật",
+    "problemCardTitle": "Bài toán đặt ra",
+    "solutionCardTitle": "Giải pháp triển khai",
+    "archEyebrow": "System Architecture Blueprint",
+    "archHeading": "Kiến trúc Hệ thống & Luồng Dữ liệu",
+    "layersDiagramTitle": "Sơ đồ Phân tầng Kiến trúc ({count} Layers)",
+    "dataLifecycleHeading": "Vòng đời xử lý & Đồng bộ dữ liệu (Data Lifecycle)",
+    "personalRoleTitle": "Vai trò & Đóng góp Cá nhân",
+    "techStackTitle": "Tech Stack sử dụng",
+    "challengesTitle": "Thách thức Kỹ thuật & Cách giải quyết",
+    "issuePrefix": "Vấn đề:",
+    "resolutionPrefix": "Giải pháp:",
+    "outcomesTitle": "Kết quả & Giá trị đạt được",
+    "nextNavAria": "Điều hướng dự án tiếp theo",
+    "prevProject": "Dự án trước",
+    "allProjectsBtn": "Tất cả dự án",
+    "nextProject": "Dự án tiếp theo"
+  },
+  "NotFound": {
+    "code": "404 — Không tìm thấy nội dung",
+    "title": "Dự án hoặc trang bạn tìm không tồn tại",
+    "description": "Đường dẫn có thể đã thay đổi. Bạn có thể quay về trang chủ để xem danh sách dự án hoặc mở trang CV trực tuyến.",
+    "backHome": "Về Trang chủ",
+    "viewResume": "Xem CV (/resume)"
+  },
+  "Portfolio": {
+    "personal": {
+      "fullName": "Ngô Hữu Nam",
+      "displayName": "NamNH",
+      "brand": "<NamNH />",
+      "role": "Frontend Engineer",
+      "headline": "Xây dựng ứng dụng Web hiện đại, kiến trúc chuẩn mực & trải nghiệm mượt mà.",
+      "subheadline": "Frontend Engineer chuyên sâu hệ sinh thái React.js, Next.js, TypeScript & Angular — tập trung tối ưu hiệu năng, tích hợp bản đồ số GIS và hệ thống quản trị doanh nghiệp.",
+      "shortBio": "Tốt nghiệp Kỹ thuật Phần mềm tại Đại học FPT và có kinh nghiệm triển khai thực chiến các dự án B2B/Enterprise cho đối tác Nhật Bản (WillSmart), MobiFone và Teracom Solution. Tôi chú trọng kiến trúc component tái sử dụng, quản lý state rõ ràng, tối ưu Core Web Vitals và giao diện chuẩn UX trên mọi thiết bị.",
+      "mission": "Thu hẹp khoảng cách giữa Thiết kế & Kỹ thuật phần mềm: nơi tư duy kiến trúc sạch gặp gỡ trải nghiệm người dùng tinh tế.",
+      "motto": "Keep moving, don't settle.",
+      "birthDate": "01/10/2002",
+      "gender": "Nam",
+      "location": "Hà Nội, Việt Nam",
+      "email": "ngohuunam2002@gmail.com",
+      "phone": "0327 033 756",
+      "phoneHref": "+84327033756",
+      "website": "https://www.webgiare.xyz",
+      "availability": "Sẵn sàng cho cơ hội mới",
+      "yearsOfExperience": "2+ năm",
+      "cvPdfPath": "/cv/Ngo-Huu-Nam_CV.pdf",
+      "codeCard": {
+        "fileName": "namnh.config.ts",
+        "lines": [
+          { "key": "engineer", "value": "\"Ngô Hữu Nam\"" },
+          { "key": "focus", "value": "[\"React\", \"Next.js\", \"TypeScript\"]" },
+          { "key": "domain", "value": "\"Enterprise UI & GIS Maps\"" },
+          { "key": "location", "value": "\"Hanoi, VN\"" }
+        ]
+      }
+    },
+    "navigation": {
+      "homeAnchors": [
+        { "id": "hero", "label": "Tôi là ai", "href": "/#hero" },
+        { "id": "experience", "label": "Kinh nghiệm", "href": "/#experience" },
+        { "id": "projects", "label": "Dự án & Kiến trúc", "href": "/#projects" },
+        { "id": "skills", "label": "Năng lực", "href": "/#skills" },
+        { "id": "contact", "label": "Liên hệ", "href": "/#contact" }
+      ],
+      "routes": [
+        { "label": "CV / Resume", "href": "/resume" }
+      ]
+    },
+    "socials": [
+      {
+        "id": "github",
+        "label": "GitHub",
+        "url": "https://github.com/devnamnh2k2",
+        "handle": "@devnamnh2k2"
+      },
+      {
+        "id": "website",
+        "label": "Portfolio cũ",
+        "url": "https://www.webgiare.xyz/",
+        "handle": "webgiare.xyz"
+      },
+      {
+        "id": "teracom",
+        "label": "Sản phẩm Live",
+        "url": "https://teracom-solution.vn/vi/",
+        "handle": "teracom-solution.vn"
+      },
+      {
+        "id": "email",
+        "label": "Email",
+        "url": "mailto:ngohuunam2002@gmail.com",
+        "handle": "ngohuunam2002@gmail.com"
+      }
+    ],
+    "stats": [
+      { "value": "6+", "label": "Dự án thực chiến & sản phẩm hoàn thiện" },
+      { "value": "2+ năm", "label": "Kinh nghiệm phát triển giao diện Web" },
+      { "value": "3 mảng", "label": "GIS Nhật Bản · Viễn thông · Corporate SSR" },
+      { "value": "95+", "label": "Mục tiêu điểm hiệu năng & SEO Core Web Vitals" }
+    ],
+    "experiences": [
+      {
+        "id": "exp-willsmart",
+        "role": "Frontend Developer",
+        "company": "Dự án WillSmart (Thị trường Nhật Bản)",
+        "projectContext": "Hệ thống Quản lý Bất động sản & Nhà trống (Akiya) tích hợp GIS",
+        "employmentType": "Full-time Project",
+        "period": "06/2025 – Hiện tại",
+        "startDate": "06/2025",
+        "endDate": "Hiện tại",
+        "current": true,
+        "location": "Hà Nội, Việt Nam",
+        "summary": "Phụ trách kiến trúc Frontend và tích hợp bản đồ số chuyên dụng Nhật Bản cho nền tảng quản lý dữ liệu bất động sản & nhà bỏ trống cấp quận/huyện.",
+        "achievements": [
+          "Thiết kế và khởi tạo toàn bộ base source code chuẩn hóa với React.js, Vite, TypeScript và hệ thống design system từ shadcn/ui + Tailwind CSS.",
+          "Tích hợp trực tiếp Zenrin Map API (hệ thống bản đồ GIS nội địa Nhật Bản): xử lý marker clustering, lớp bản đồ hành chính, popup tra cứu thông tin lô đất và đồng bộ tọa độ theo viewport.",
+          "Tối ưu cơ chế fetching, caching, background refetch và đồng bộ bộ lọc đa chiều với TanStack Query (React Query), giảm thiểu re-render khi thao tác bản đồ liên tục."
+        ],
+        "techStack": ["React.js", "Vite", "TypeScript", "shadcn/ui", "Tailwind CSS", "TanStack Query", "Zenrin Map API"],
+        "relatedProjectId": "willsmart-japan-gis"
+      },
+      {
+        "id": "exp-mobifone-ibc",
+        "role": "Frontend Developer",
+        "company": "Dự án MobiFone IBC System",
+        "projectContext": "Hệ thống Quản lý Kỳ nghiệm thu Đối tác & Biên bản Trực tuyến",
+        "employmentType": "Enterprise Project",
+        "period": "03/2025 – 05/2025",
+        "startDate": "03/2025",
+        "endDate": "05/2025",
+        "location": "Hà Nội, Việt Nam",
+        "summary": "Xây dựng ứng dụng web B2B số hóa quy trình nghiệm thu đối tác và tự động kết xuất biên bản nghiệp vụ cho các bên liên quan.",
+        "achievements": [
+          "Kiến trúc hóa base source Frontend (module routing, phân quyền giao diện, form validation phức tạp và reusable table/filter components) cho đội ngũ 4 thành viên.",
+          "Xây dựng engine xuất biên bản nghiệm thu trực tuyến ra file Word (.docx) chuẩn biểu mẫu doanh nghiệp ngay trên trình duyệt bằng docx.js, rút ngắn thời gian tổng hợp hồ sơ thủ công.",
+          "Chuẩn hóa UI/UX sạch sẽ, nhất quán với shadcn/ui và Tailwind CSS giúp nghiệp vụ đối soát nhiều trường dữ liệu trở nên trực quan."
+        ],
+        "techStack": ["React.js", "Vite", "TypeScript", "shadcn/ui", "Tailwind CSS", "docx.js", "RESTful API"],
+        "relatedProjectId": "mobifone-ibc-system"
+      },
+      {
+        "id": "exp-teracom",
+        "role": "Frontend Developer",
+        "company": "Teracom Solution",
+        "projectContext": "Corporate Website & Landing Page Đa ngôn ngữ",
+        "employmentType": "Full-time",
+        "period": "01/2025 – 03/2025",
+        "startDate": "01/2025",
+        "endDate": "03/2025",
+        "location": "Hà Nội, Việt Nam",
+        "summary": "Phát triển và tối ưu hóa trang web giới thiệu doanh nghiệp Teracom Solution hướng tới chuẩn SEO kỹ thuật và trải nghiệm mượt trên mọi kích thước màn hình.",
+        "achievements": [
+          "Xây dựng giao diện Responsive hoàn chỉnh trên Next.js + Tailwind CSS + Swiper.js, đảm bảo hiển thị sắc nét từ Mobile tới màn hình lớn.",
+          "Tối ưu hóa Technical SEO (Server-Side Rendering, semantic HTML, meta tags, tối ưu ảnh WebP và tốc độ tải trang ban đầu).",
+          "Tích hợp RESTful API hiển thị nội dung dịch vụ, tin tức và xử lý triệt để các lỗi giao diện cross-browser (Safari/Chrome Mobile)."
+        ],
+        "techStack": ["Next.js", "Tailwind CSS", "Swiper.js", "RESTful API", "Technical SEO"],
+        "relatedProjectId": "teracom-solution"
+      },
+      {
+        "id": "exp-mobifone-cms",
+        "role": "Frontend Developer",
+        "company": "Dự án MobiFone CMS-MLMB",
+        "projectContext": "Hệ thống Quản trị Nội dung, Tài liệu & Điểm tin Nội bộ",
+        "employmentType": "Enterprise Project",
+        "period": "09/2024 – 01/2025",
+        "startDate": "09/2024",
+        "endDate": "01/2025",
+        "location": "Hà Nội, Việt Nam",
+        "summary": "Phát triển cổng quản trị CMS phục vụ biên tập, lưu trữ và phê duyệt tài liệu, tin tức, tiêu điểm.",
+        "achievements": [
+          "Thiết lập cấu trúc dự án cơ sở (component library, dynamic routing, global state management & Axios interceptors).",
+          "Triển khai đầy đủ các phân hệ CRUD bài viết (Articles), tài liệu đính kèm (Documents), bản tin nổi bật (Highlights) và luồng gửi/duyệt yêu cầu (Requests).",
+          "Kết hợp Ant Design và Tailwind CSS để tối ưu năng suất nhập liệu bảng biểu lớn, bộ lọc nâng cao và trình soạn thảo nội dung."
+        ],
+        "techStack": ["React.js", "Vite", "Tailwind CSS", "Ant Design", "RESTful API"],
+        "relatedProjectId": "mobifone-cms-mlmb"
+      },
+      {
+        "id": "exp-academic-projects",
+        "role": "Frontend Developer (Team Lead UI)",
+        "company": "FPT University — Dự án ERMS & BestCV",
+        "projectContext": "Đồ án Tốt nghiệp (ERMS) & Dự án Chuyên ngành (BestCV)",
+        "employmentType": "Capstone & Academic",
+        "period": "01/2024 – 12/2024",
+        "startDate": "01/2024",
+        "endDate": "12/2024",
+        "location": "Hà Nội, Việt Nam",
+        "summary": "Đảm nhận vai trò xây dựng kiến trúc base Frontend cho hai hệ thống quy mô nhóm 4–5 thành viên trên cả hai hệ sinh thái Angular 17 và React.js.",
+        "achievements": [
+          "ERMS (09/2024 – 12/2024): Xây dựng hệ thống cho thuê thiết bị bằng Angular 17 + NG-ZORRO + Tailwind CSS; tích hợp Google Maps hiển thị trực quan vị trí kho/thiết bị và quản lý vòng đời đơn thuê.",
+          "BestCV (01/2024 – 03/2024): Phát triển nền tảng tuyển dụng đa tác nhân (ứng viên & nhà tuyển dụng) với React.js, Vite, Redux Toolkit và Ant Design."
+        ],
+        "techStack": ["Angular 17", "React.js", "Redux Toolkit", "NG-ZORRO", "Google Maps API", "Ant Design"],
+        "relatedProjectId": "erms-equipment-rental"
+      }
+    ],
+    "projects": [
+      {
+        "id": "willsmart-japan-gis",
+        "title": "WillSmart — Nền tảng GIS Quản lý Bất động sản & Nhà trống Nhật Bản",
+        "shortTitle": "WillSmart GIS Japan",
+        "tagline": "Quản lý dữ liệu nhà trống (Akiya) và bản đồ địa chính cấp quận tại Nhật Bản với Zenrin Map API.",
+        "category": "Enterprise GIS",
+        "clientOrOrg": "WillSmart (Japan Market)",
+        "period": "06/2025 – Hiện tại",
+        "status": "Production / Ongoing",
+        "teamSize": 3,
+        "role": "Frontend Developer (Base Architecture & GIS Integration)",
+        "featured": true,
+        "accentColor": "from-sky-500/20 via-cyan-500/10 to-transparent",
+        "overview": "WillSmart là hệ thống web-app chuyên biệt phục vụ chính quyền địa phương và đơn vị vận hành tại Nhật Bản trong việc theo dõi, khảo sát và quản lý quỹ bất động sản cùng nhà bỏ trống (Akiya) theo từng khu vực hành chính.",
+        "problemStatement": "Dữ liệu bất động sản và nhà trống tại các quận ở Nhật Bản phân tán trên nhiều bảng biểu, đòi hỏi khả năng tra cứu trực quan trên bản đồ nội địa độ chính xác cao (Zenrin) kết hợp bộ lọc thuộc tính phức tạp mà không gây giật lag trình duyệt.",
+        "solutionOverview": "Xây dựng kiến trúc SPA hiện đại với React + Vite + shadcn/ui, tách biệt hoàn toàn lớp điều khiển bản đồ Zenrin SDK khỏi luồng render UI React và đồng bộ dữ liệu bất đồng bộ qua TanStack Query theo bounding-box của khung nhìn.",
+        "architecture": {
+          "badge": "GIS Viewport Sync + TanStack Query Cache",
+          "summary": "Kiến trúc tách lớp giữa React UI State, Server-State Cache (React Query) và Imperative Map Adapter (Zenrin SDK) giúp thao tác kéo/zoom bản đồ đạt 60fps ngay cả khi hiển thị nhiều điểm dữ liệu.",
+          "nodes": [
+            {
+              "id": "ui-shell",
+              "layer": "Presentation Layer",
+              "title": "shadcn/ui Workspace & Split Inspector",
+              "tech": ["React.js", "TypeScript", "shadcn/ui", "Tailwind CSS"],
+              "description": "Giao diện bàn làm việc chia tách linh hoạt giữa bảng tra cứu đa điều kiện, drawer hồ sơ chi tiết căn nhà và khung bản đồ toàn màn hình."
+            },
+            {
+              "id": "map-bridge",
+              "layer": "GIS Adapter Layer",
+              "title": "Zenrin Map Imperative Bridge",
+              "tech": ["Zenrin Map API", "Custom Hooks", "Debounced Viewport"],
+              "description": "Wrapper cô lập instance bản đồ Zenrin thông qua ref, quản lý lifecycle của markers, polygons ranh giới quận và sự kiện click/zoom không kích hoạt re-render toàn trang."
+            },
+            {
+              "id": "state-cache",
+              "layer": "Server-State & Sync",
+              "title": "Query Key Spatial Caching",
+              "tech": ["TanStack Query", "REST Client"],
+              "description": "Tổ chức query keys theo bộ lọc + vùng tọa độ bản đồ, tận dụng stale-while-revalidate và prefetch chi tiết hồ sơ bất động sản khi di chuột."
+            },
+            {
+              "id": "api-backend",
+              "layer": "Backend & Spatial Data",
+              "title": "Property & District Geo APIs",
+              "tech": ["RESTful API", "GeoJSON / Coordinate Mapping"],
+              "description": "Cung cấp dữ liệu hiện trạng nhà trống, lịch sử khảo sát, chủ sở hữu và tọa độ địa lý chuẩn Nhật Bản."
+            }
+          ],
+          "dataFlow": [
+            "Người dùng thay đổi bộ lọc hoặc di chuyển khung nhìn (pan/zoom) trên bản đồ Zenrin.",
+            "Custom hook debounce tọa độ khung nhìn (300ms) và cập nhật URL/filter params.",
+            "TanStack Query kiểm tra cache theo khóa không gian; trả ngay dữ liệu cache nếu có và nạp ngầm dữ liệu mới.",
+            "GIS Adapter cập nhật diff danh sách marker trên canvas Zenrin và đồng bộ trạng thái active với thẻ chi tiết bên cạnh."
+          ]
+        },
+        "responsibilities": [
+          "Khởi tạo base source code chuẩn mực: cấu trúc thư mục theo feature, cấu hình TypeScript strict, linting, alias và hệ thống UI component với shadcn/ui.",
+          "Nghiên cứu tài liệu kỹ thuật Nhật Bản và trực tiếp tích hợp Zenrin Map API vào ứng dụng React.",
+          "Xây dựng luồng đồng bộ hai chiều giữa danh sách bất động sản/nhà trống và điểm đánh dấu trên bản đồ.",
+          "Thiết lập kiến trúc gọi API, quản lý cache, trạng thái loading/error/optimistic update bằng TanStack Query."
+        ],
+        "challenges": [
+          {
+            "title": "Xung đột vòng đời Imperative Map SDK với React Declarative Render",
+            "problem": "Zenrin Map API thao tác trực tiếp lên DOM/Canvas; nếu gắn trực tiếp vào state React thông thường sẽ làm bản đồ bị khởi tạo lại hoặc nhấp nháy marker khi đổi bộ lọc.",
+            "solution": "Xây dựng lớp MapController bridge giữ instance bản đồ ổn định trong useRef, chỉ diff danh sách ID bất động sản để thêm/xóa/highlight marker cần thiết."
+          },
+          {
+            "title": "Tối ưu tần suất gọi API khi kéo & thu phóng bản đồ liên tục",
+            "problem": "Mỗi thao tác kéo bản đồ phát sinh hàng chục sự kiện viewport, dễ gây nghẽn mạng và race-condition dữ liệu cũ đè dữ liệu mới.",
+            "solution": "Kết hợp debounced bounds + AbortSignal tự động của TanStack Query giúp hủy request cũ ngay khi người dùng tiếp tục dịch chuyển bản đồ."
+          }
+        ],
+        "metrics": [
+          {
+            "value": "60 FPS",
+            "label": "Tương tác bản đồ mượt mà",
+            "detail": "Tách biệt lớp render marker khỏi cây component UI chính"
+          },
+          {
+            "value": "3 người",
+            "label": "Quy mô nhóm tinh gọn",
+            "detail": "Base source chuẩn giúp cả nhóm phát triển tính năng song song nhanh chóng"
+          },
+          {
+            "value": "~45%",
+            "label": "Giảm request dư thừa",
+            "detail": "Nhờ cơ chế spatial query caching & debounced viewport"
+          }
+        ],
+        "techStack": ["React.js", "Vite", "TypeScript", "shadcn/ui", "Tailwind CSS", "TanStack Query", "Zenrin Map API"],
+        "links": {},
+        "screens": [
+          {
+            "title": "Bản đồ GIS Zenrin & Bộ lọc Nhà trống (Akiya)",
+            "caption": "Giao diện split-view đồng bộ thời gian thực giữa danh sách tài sản và điểm tọa độ quận/huyện.",
+            "type": "map-gis",
+            "highlights": ["Zenrin Map Layers", "Spatial Filter Sync", "Property Detail Drawer"]
+          }
+        ]
+      },
+      {
+        "id": "mobifone-ibc-system",
+        "title": "MobiFone IBC System — Quản lý Kỳ nghiệm thu & Biên bản Trực tuyến",
+        "shortTitle": "MobiFone IBC System",
+        "tagline": "Số hóa quy trình đối soát kỳ nghiệm thu đối tác và tự động kết xuất biên bản Word chuẩn mẫu trên trình duyệt.",
+        "category": "B2B Workflow",
+        "clientOrOrg": "MobiFone IBC Project",
+        "period": "03/2025 – 05/2025",
+        "status": "Delivered",
+        "teamSize": 4,
+        "role": "Frontend Developer (Base Architecture & Document Engine)",
+        "featured": true,
+        "accentColor": "from-blue-600/20 via-indigo-500/10 to-transparent",
+        "overview": "MobiFone IBC System là hệ thống nghiệp vụ giúp quản lý tập trung các kỳ nghiệm thu với đối tác, theo dõi tiến độ đối soát và khởi tạo nhanh biên bản nghiệm thu trực tuyến để các bên liên quan phê duyệt, xử lý.",
+        "problemStatement": "Quy trình theo dõi kỳ nghiệm thu và soạn thảo biên bản thủ công bằng file rời rạc dễ sai lệch số liệu, mất nhiều thời gian định dạng văn bản và khó tra cứu lịch sử giữa nhiều bên đối tác.",
+        "solutionOverview": "Xây dựng web-app quản lý tập trung trên nền React + Vite + shadcn/ui, tích hợp module kết xuất tài liệu phía client với docx.js cho phép biến dữ liệu nghiệm thu đã xác thực thành file biên bản .docx đúng chuẩn thể thức ngay lập tức.",
+        "architecture": {
+          "badge": "Client-Side DOCX Generation + Modular Form Engine",
+          "summary": "Kiến trúc xử lý biểu mẫu nghiệp vụ nhiều bước kết hợp bộ sinh tài liệu Client-side DOCX giúp giảm tải cho máy chủ và cho phép xem trước/tải biên bản tức thì.",
+          "nodes": [
+            {
+              "id": "workspace-ui",
+              "layer": "UI & Workflow Layer",
+              "title": "Acceptance Period Dashboard & Tables",
+              "tech": ["React.js", "shadcn/ui", "Tailwind CSS"],
+              "description": "Hệ thống bảng dữ liệu đối tác, trạng thái kỳ nghiệm thu, bộ lọc theo giai đoạn và modal đối soát chi tiết."
+            },
+            {
+              "id": "validation-layer",
+              "layer": "Domain Validation",
+              "title": "Schema-Driven Acceptance Forms",
+              "tech": ["TypeScript", "Form State & Validators"],
+              "description": "Kiểm tra chặt chẽ tính hợp lệ của kỳ hạn, chỉ số nghiệm thu, đại diện các bên và điều kiện hoàn tất trước khi khóa biên bản."
+            },
+            {
+              "id": "docx-engine",
+              "layer": "Document Engine",
+              "title": "Browser DOCX Compiler",
+              "tech": ["docx.js", "Template Builders"],
+              "description": "Ánh xạ JSON dữ liệu nghiệm thu sang cấu trúc bảng biểu, quốc hiệu, chữ ký đại diện và định dạng trang A4 chuẩn file Word."
+            },
+            {
+              "id": "rest-service",
+              "layer": "Integration Layer",
+              "title": "Partner & Acceptance REST API",
+              "tech": ["RESTful API", "Auth & Role Guards"],
+              "description": "Đồng bộ hồ sơ kỳ nghiệm thu, lưu vết chỉnh sửa và phân quyền truy cập cho từng nhóm nghiệp vụ."
+            }
+          ],
+          "dataFlow": [
+            "Nhân sự nghiệp vụ chọn đối tác và kỳ nghiệm thu cần xử lý trên bảng điều khiển.",
+            "Hệ thống nạp dữ liệu chi tiết, kiểm tra ràng buộc số liệu qua lớp schema validation.",
+            "Khi xác nhận tạo biên bản, dữ liệu chuẩn hóa được truyền vào trình biên dịch docx.js ngay trên trình duyệt.",
+            "Trình duyệt sinh tệp .docx hoàn chỉnh đúng biểu mẫu quy định sẵn sàng tải xuống hoặc lưu trữ hồ sơ."
+          ]
+        },
+        "responsibilities": [
+          "Xây dựng toàn bộ base source code Frontend làm nền tảng phát triển chung cho team 4 người.",
+          "Thiết kế hệ thống UI components tái sử dụng dựa trên shadcn/ui + Tailwind CSS đảm bảo tính đồng nhất cao.",
+          "Phát triển module khởi tạo biên bản trực tuyến và xuất file Word (.docx) tự động bằng thư viện docx.js.",
+          "Phối hợp với đội Backend thống nhất cấu trúc API quản lý kỳ nghiệm thu đối tác."
+        ],
+        "challenges": [
+          {
+            "title": "Đảm bảo định dạng biên bản Word phức tạp trên mọi phiên bản MS Word",
+            "problem": "Biên bản nghiệm thu yêu cầu bảng lồng nhau, căn lề chuẩn hành chính, header/footer và khối chữ ký nhiều bên dễ bị vỡ khung khi dữ liệu dài ngắn khác nhau.",
+            "solution": "Xây dựng các hàm helper tạo bảng động (dynamic table builders) trong docx.js với độ rộng cột chuẩn DXA và quy tắc ngắt trang an toàn."
+          }
+        ],
+        "metrics": [
+          {
+            "value": "< 1 giây",
+            "label": "Thời gian xuất biên bản",
+            "detail": "Sinh file .docx trực tiếp tại trình duyệt không chờ server render"
+          },
+          {
+            "value": "4 thành viên",
+            "label": "Làm việc trên chung Base",
+            "detail": "Kiến trúc module hóa giúp giảm xung đột code khi ghép tính năng"
+          },
+          {
+            "value": "100%",
+            "label": "Chuẩn hóa biểu mẫu",
+            "detail": "Loại bỏ lỗi sai lệch định dạng so với nhập liệu Word thủ công"
+          }
+        ],
+        "techStack": ["React.js", "Vite", "TypeScript", "shadcn/ui", "Tailwind CSS", "docx.js", "RESTful API"],
+        "links": {},
+        "screens": [
+          {
+            "title": "Quản lý Kỳ nghiệm thu & Xuất Biên bản DOCX",
+            "caption": "Bảng theo dõi tiến độ đối tác kết hợp trình khởi tạo biên bản trực tuyến một chạm.",
+            "type": "doc-engine",
+            "highlights": ["Acceptance Timeline", "Instant .DOCX Export", "Stakeholder Sign-off"]
+          }
+        ]
+      },
+      {
+        "id": "teracom-solution",
+        "title": "Teracom Solution — Corporate Website & Digital Presence",
+        "shortTitle": "Teracom Solution Web",
+        "tagline": "Website giới thiệu doanh nghiệp công nghệ chuẩn SSR, tối ưu tốc độ tải trang và Technical SEO.",
+        "category": "Corporate SSR",
+        "clientOrOrg": "Teracom Solution Co., Ltd",
+        "period": "01/2025 – 03/2025",
+        "status": "Live Production",
+        "teamSize": 2,
+        "role": "Frontend Developer (UI Engineering, Responsive & SEO)",
+        "featured": true,
+        "accentColor": "from-emerald-500/20 via-teal-500/10 to-transparent",
+        "overview": "Trang web chính thức giới thiệu năng lực công nghệ, giải pháp phần mềm, văn hóa doanh nghiệp và tin tức của công ty Teracom Solution tại thị trường Việt Nam & Quốc tế.",
+        "problemStatement": "Website doanh nghiệp cần truyền tải hình ảnh chuyên nghiệp, hiệu ứng chuyển cảnh mượt mà trên cả điện thoại lẫn máy tính nhưng vẫn phải đạt điểm chuẩn SEO cao để thu hút khách hàng B2B qua công cụ tìm kiếm.",
+        "solutionOverview": "Ứng dụng kiến trúc Server-Side Rendering (SSR) của Next.js kết hợp Tailwind CSS và Swiper.js được lazy-load hợp lý, đảm bảo nội dung HTML được lập chỉ mục đầy đủ cùng tốc độ hiển thị tức thì.",
+        "architecture": {
+          "badge": "Next.js SSR + Core Web Vitals & SEO Pipeline",
+          "summary": "Kết hợp Server Components để render HTML chuẩn ngữ nghĩa cho bot tìm kiếm và Client Islands gọn nhẹ cho slider tương tác đa thiết bị.",
+          "nodes": [
+            {
+              "id": "ssr-pages",
+              "layer": "Rendering Layer",
+              "title": "Next.js Server-Side & Metadata Engine",
+              "tech": ["Next.js", "Semantic HTML5", "OpenGraph / Meta"],
+              "description": "Render sẵn cấu trúc nội dung phía server, tự động sinh thẻ meta chuẩn SEO cho từng trang chuyên mục và ngôn ngữ."
+            },
+            {
+              "id": "responsive-ui",
+              "layer": "UI & Motion Layer",
+              "title": "Multi-Device Responsive Sections",
+              "tech": ["Tailwind CSS", "CSS3", "Swiper.js"],
+              "description": "Hệ thống lưới linh hoạt mobile-first, carousel cảm ứng mượt mà và tối ưu hiển thị hình ảnh bằng next/image."
+            },
+            {
+              "id": "cms-api",
+              "layer": "Content Integration",
+              "title": "RESTful Content & Contact APIs",
+              "tech": ["RESTful API", "Server Fetch Caching"],
+              "description": "Kết nối dữ liệu bài viết, giải pháp, tuyển dụng và biểu mẫu liên hệ khách hàng doanh nghiệp."
+            }
+          ],
+          "dataFlow": [
+            "Request truy cập trang `/vi/` được Next.js xử lý phía Server và nạp dữ liệu nội dung qua RESTful API.",
+            "Server trả về HTML hoàn chỉnh kèm đầy đủ metadata SEO giúp First Contentful Paint hiển thị ngay lập tức.",
+            "Các khối tương tác như Swiper slider hydrate độc lập trên client với thao tác vuốt mượt trên iOS/Android."
+          ]
+        },
+        "responsibilities": [
+          "Phát triển toàn bộ giao diện người dùng từ bản thiết kế với độ chính xác pixel-perfect.",
+          "Đảm bảo tương thích Responsive mượt mà trên nhiều kích thước màn hình (Mobile, Tablet, Laptop, Widescreen).",
+          "Rà soát, sửa lỗi giao diện và tối ưu hóa các tiêu chí Technical SEO (heading hierarchy, image optimization, meta tags, performance).",
+          "Tích hợp RESTful API hiển thị dữ liệu động trên các chuyên mục của website."
+        ],
+        "challenges": [
+          {
+            "title": "Cân bằng giữa Slider giàu hình ảnh và chỉ số LCP / CLS trên Mobile",
+            "problem": "Các khối hero banner và carousel sử dụng Swiper.js cùng ảnh độ phân giải cao dễ gây nhảy bố cục (CLS) và chậm LCP trên mạng di động.",
+            "solution": "Cố định tỷ lệ khung hình (aspect-ratio) bằng CSS trước khi JS hydrate, ưu tiên preload ảnh đầu tiên dạng WebP và chỉ khởi tạo Swiper cho các slide trong tầm nhìn."
+          }
+        ],
+        "metrics": [
+          {
+            "value": "Live",
+            "label": "Vận hành thực tế",
+            "detail": "Đang hoạt động tại teracom-solution.vn/vi/"
+          },
+          {
+            "value": "100%",
+            "label": "Tương thích đa thiết bị",
+            "detail": "Kiểm thử thực tế trên Safari iOS, Android & Desktop"
+          },
+          {
+            "value": "Chuẩn SEO",
+            "label": "Cấu trúc SSR sạch",
+            "detail": "Tối ưu semantic tags, tốc độ tải & thẻ chia sẻ mạng xã hội"
+          }
+        ],
+        "techStack": ["Next.js", "Tailwind CSS", "CSS3", "Swiper.js", "RESTful API", "SEO Optimization"],
+        "links": {
+          "live": "https://teracom-solution.vn/vi/"
+        },
+        "screens": [
+          {
+            "title": "Trang chủ Teracom Solution (teracom-solution.vn)",
+            "caption": "Giao diện doanh nghiệp hiện đại, đa thiết bị, tối ưu chuẩn SEO và tốc độ phản hồi.",
+            "type": "ssr-landing",
+            "highlights": ["Next.js SSR", "Responsive Touch Slider", "Technical SEO Ready"]
+          }
+        ]
+      },
+      {
+        "id": "mobifone-cms-mlmb",
+        "title": "MobiFone CMS-MLMB — Hệ thống Quản trị Nội dung & Tài liệu",
+        "shortTitle": "MobiFone CMS-MLMB",
+        "tagline": "Cổng quản trị tập trung tài liệu, tin tức, tiêu điểm và luồng yêu cầu nghiệp vụ nội bộ.",
+        "category": "Enterprise CMS",
+        "clientOrOrg": "MobiFone MLMB Project",
+        "period": "09/2024 – 01/2025",
+        "status": "Delivered",
+        "teamSize": 3,
+        "role": "Frontend Developer (Base Source & Core CRUD Modules)",
+        "featured": true,
+        "accentColor": "from-amber-500/20 via-orange-500/10 to-transparent",
+        "overview": "Hệ thống CMS chuyên dụng phục vụ việc biên tập, phân loại và xuất bản tài liệu (Documents), tin tức (News), bản tin nổi bật (Highlights) cũng như xử lý các yêu cầu nội dung trên một bàn làm việc thống nhất.",
+        "problemStatement": "Khối lượng bài viết và tài liệu nghiệp vụ đa định dạng cần một giao diện quản trị thao tác nhanh, phân tách rõ trạng thái bản nháp/phê duyệt/xuất bản và dễ mở rộng thêm phân hệ mới.",
+        "solutionOverview": "Xây dựng kiến trúc SPA chuẩn hóa trên React.js + Vite + Ant Design + Tailwind CSS, gom nhóm logic bảng dữ liệu, phân trang, tìm kiếm và upload tệp thành các module dùng chung cho toàn dự án.",
+        "architecture": {
+          "badge": "Modular Admin Architecture + Reusable CRUD Engine",
+          "summary": "Chuẩn hóa luồng dữ liệu từ tầng HTTP Interceptor, State Store đến hệ thống Form/Table cấu hình hóa của Ant Design.",
+          "nodes": [
+            {
+              "id": "admin-ui",
+              "layer": "Admin UI Layer",
+              "title": "Ant Design + Tailwind Backoffice",
+              "tech": ["React.js", "Ant Design", "Tailwind CSS"],
+              "description": "Giao diện quản trị mật độ thông tin cao gồm Data Table phân trang, bộ lọc đa tiêu chí, trình quản lý tài liệu và modal biên tập bài viết."
+            },
+            {
+              "id": "routing-state",
+              "layer": "Application Core",
+              "title": "Protected Routing & Centralized State",
+              "tech": ["React Router", "State Management", "Custom Hooks"],
+              "description": "Quản lý phiên đăng nhập, điều hướng phân hệ theo quyền và lưu giữ trạng thái bộ lọc khi chuyển đổi giữa danh sách và trang chi tiết."
+            },
+            {
+              "id": "api-layer",
+              "layer": "Service Layer",
+              "title": "Typed API Services & File Upload",
+              "tech": ["RESTful API", "Multipart Upload", "Error Interceptors"],
+              "description": "Xử lý chuẩn hóa request/response cho Articles, Documents, Highlights, Requests và thông báo lỗi tập trung."
+            }
+          ],
+          "dataFlow": [
+            "Biên tập viên đăng nhập, hệ thống nạp cấu hình phân quyền và khởi tạo menu điều hướng tương ứng.",
+            "Các thao tác tạo/sửa/xóa Bài viết, Tài liệu hoặc Yêu cầu đi qua lớp Form validation và Service API thống nhất.",
+            "Bảng dữ liệu tự động cập nhật trạng thái mới, đồng bộ phân trang và thông báo kết quả xử lý tức thì."
+          ]
+        },
+        "responsibilities": [
+          "Thiết kế và dựng base source code ban đầu: cấu trúc component, UI layout, routing và quản lý state.",
+          "Xây dựng trọn vẹn các phân hệ CRUD: Bài viết (Article), Tài liệu (Document), Tiêu điểm (Highlights) và Yêu cầu (Request).",
+          "Tối ưu trải nghiệm nhập liệu, tìm kiếm, phân trang và xử lý trạng thái tải dữ liệu cho người dùng quản trị."
+        ],
+        "challenges": [
+          {
+            "title": "Tránh lặp code giữa nhiều phân hệ CRUD có cấu trúc tương đồng",
+            "problem": "Bốn phân hệ Articles, Documents, Highlights và Requests đều có luồng danh sách, lọc, phân trang, thêm/sửa/xóa dễ dẫn đến nhân bản code khó bảo trì.",
+            "solution": "Trừu tượng hóa thành các custom hooks quản lý table query params và wrapper Modal/Form dùng chung, giảm đáng kể thời gian phát triển mỗi module mới."
+          }
+        ],
+        "metrics": [
+          {
+            "value": "4 phân hệ",
+            "label": "Hoàn thiện đồng bộ",
+            "detail": "Articles, Documents, Highlights & Request Workflows"
+          },
+          {
+            "value": "Vite HMR",
+            "label": "Tốc độ build & dev nhanh",
+            "detail": "Cấu trúc base gọn nhẹ, dễ mở rộng cho nhóm 3 dev"
+          }
+        ],
+        "techStack": ["React.js", "Vite", "Tailwind CSS", "Ant Design", "RESTful API"],
+        "links": {},
+        "screens": [
+          {
+            "title": "Bàn làm việc Quản trị Nội dung & Tài liệu",
+            "caption": "Giao diện quản lý đa phân hệ với bộ lọc tức thì và quy trình xử lý yêu cầu rõ ràng.",
+            "type": "cms-workflow",
+            "highlights": ["Document Repository", "News & Highlights Editor", "Request Approval Flow"]
+          }
+        ]
+      },
+      {
+        "id": "erms-equipment-rental",
+        "title": "ERMS — Hệ thống Quản lý Cho thuê Thiết bị tích hợp Google Maps",
+        "shortTitle": "ERMS Equipment Rental",
+        "tagline": "Nền tảng quản lý danh mục thiết bị, đơn thuê và định vị trực quan thiết bị trên Google Maps với Angular 17.",
+        "category": "Rental & Maps",
+        "clientOrOrg": "FPT University — Capstone Project (Fall 2024)",
+        "period": "09/2024 – 12/2024",
+        "status": "Capstone Project",
+        "teamSize": 5,
+        "role": "Frontend Developer (Base Architecture, CRUD & Google Maps)",
+        "featured": true,
+        "accentColor": "from-rose-500/20 via-pink-500/10 to-transparent",
+        "overview": "ERMS (Equipment Rental Management System) là đồ án tốt nghiệp tại Đại học FPT giải quyết bài toán số hóa hoạt động cho thuê thiết bị: từ tra cứu kho thiết bị trên bản đồ, đặt lịch thuê đến quản lý vòng đời đơn hàng.",
+        "problemStatement": "Khách hàng và đơn vị vận hành gặp khó khăn khi kiểm tra thiết bị còn sẵn tại điểm kho nào gần nhất cũng như theo dõi trạng thái đơn thuê theo thời gian thực.",
+        "solutionOverview": "Phát triển ứng dụng Frontend trên nền Angular 17 kết hợp bộ thư viện NG-ZORRO (Ant Design cho Angular), Tailwind CSS và tích hợp trực tiếp Google Maps để định vị kho/thiết bị trực quan.",
+        "architecture": {
+          "badge": "Angular 17 Modular Architecture + Google Maps Integration",
+          "summary": "Áp dụng kiến trúc rõ ràng của Angular 17 với RxJS streams, lazy-loaded routes và dịch vụ bản đồ Google Maps tách biệt.",
+          "nodes": [
+            {
+              "id": "angular-shell",
+              "layer": "Frontend Framework",
+              "title": "Angular 17 Feature Modules & Lazy Routes",
+              "tech": ["Angular 17", "TypeScript", "Tailwind CSS", "NG-ZORRO"],
+              "description": "Tách biệt phân hệ khách thuê và quản trị viên bằng lazy-loading routes, giảm dung lượng bundle tải lần đầu."
+            },
+            {
+              "id": "gmap-module",
+              "layer": "Geolocation Layer",
+              "title": "Interactive Google Maps Equipment View",
+              "tech": ["Google Maps API", "Location Markers", "InfoWindows"],
+              "description": "Hiển thị trực quan vị trí thiết bị/kho bãi trên bản đồ, hỗ trợ xem nhanh trạng thái sẵn sàng và chuyển thẳng tới luồng tạo đơn thuê."
+            },
+            {
+              "id": "order-domain",
+              "layer": "State & Services",
+              "title": "Reactive Equipment & Order Services",
+              "tech": ["RxJS", "Angular HttpClient", "Interceptors"],
+              "description": "Xử lý luồng CRUD thiết bị, giỏ thuê, kiểm tra xung đột lịch thuê và cập nhật trạng thái đơn hàng."
+            }
+          ],
+          "dataFlow": [
+            "Người dùng tìm kiếm thiết bị theo danh mục hoặc mở chế độ xem bản đồ Google Maps.",
+            "Angular Service nạp danh sách thiết bị kèm tọa độ qua HttpClient và render điểm định vị tương ứng.",
+            "Khi tạo hoặc cập nhật đơn thuê, dữ liệu được kiểm tra hợp lệ qua Reactive Forms và đồng bộ tồn kho tức thì."
+          ]
+        },
+        "responsibilities": [
+          "Khởi tạo base source code Angular 17: cấu trúc core/shared/features, routing, state management và UI theme với NG-ZORRO + Tailwind CSS.",
+          "Phát triển trọn vẹn luồng CRUD Thiết bị (Equipment) và CRUD Đơn thuê (Orders).",
+          "Trực tiếp tích hợp tính năng xem và tra cứu vị trí thiết bị trên Google Maps trong hệ thống."
+        ],
+        "challenges": [
+          {
+            "title": "Đồng bộ bộ lọc danh sách thiết bị với chế độ hiển thị Google Maps trong Angular",
+            "problem": "Người dùng chuyển đổi liên tục giữa dạng lưới thẻ, bảng quản trị và khung bản đồ đòi hỏi trạng thái tìm kiếm phải nhất quán và không gọi lại API trùng lặp.",
+            "solution": "Sử dụng RxJS BehaviorSubject kết hợp shareReplay trong EquipmentService để chia sẻ cùng một nguồn dữ liệu đã lọc cho cả danh sách và bản đồ."
+          }
+        ],
+        "metrics": [
+          {
+            "value": "Angular 17",
+            "label": "Kiến trúc hiện đại",
+            "detail": "Chứng minh năng lực làm chủ đa framework ngoài React/Next.js"
+          },
+          {
+            "value": "5 thành viên",
+            "label": "Đồ án Tốt nghiệp FPT",
+            "detail": "Hoàn thiện đầy đủ luồng nghiệp vụ & bảo vệ thành công"
+          }
+        ],
+        "techStack": ["Angular 17", "TypeScript", "Tailwind CSS", "NG-ZORRO", "Google Maps API", "RxJS"],
+        "links": {
+          "repo": "https://github.com/devnamnh2k2/ERMS_Fall24",
+          "repoLabel": "GitHub Repository"
+        },
+        "screens": [
+          {
+            "title": "Định vị Thiết bị Google Maps & Quản lý Đơn thuê",
+            "caption": "Tra cứu vị trí thiết bị trực quan và xử lý vòng đời đơn hàng trên Angular 17.",
+            "type": "rental-map",
+            "highlights": ["Google Maps Equipment View", "Equipment & Order CRUD", "Angular 17 + NG-ZORRO"]
+          }
+        ]
+      },
+      {
+        "id": "bestcv-platform",
+        "title": "BestCV — Nền tảng Kết nối Tuyển dụng & Quản lý Hồ sơ Ứng viên",
+        "shortTitle": "BestCV Platform",
+        "tagline": "Hệ thống kết nối ứng viên tìm việc và nhà tuyển dụng với trình quản lý CV và tin đăng trực quan.",
+        "category": "HR Tech",
+        "clientOrOrg": "FPT University — Software Development Project",
+        "period": "01/2024 – 03/2024",
+        "status": "Delivered",
+        "teamSize": 4,
+        "role": "Frontend Developer (Base Architecture & CV/Job Modules)",
+        "featured": false,
+        "accentColor": "from-violet-500/20 via-purple-500/10 to-transparent",
+        "overview": "BestCV là nền tảng web phục vụ hai nhóm người dùng chính: ứng viên tìm việc (khởi tạo, quản lý CV và ứng tuyển) và nhà tuyển dụng (đăng tin tuyển dụng, sàng lọc hồ sơ ứng viên).",
+        "problemStatement": "Cần xây dựng giao diện tách biệt rõ ràng quyền hạn và luồng trải nghiệm cho nhiều nhóm tác nhân (Candidate, Recruiter, Admin) trên cùng một ứng dụng SPA.",
+        "solutionOverview": "Xây dựng kiến trúc Frontend với React.js + Vite, quản lý state toàn cục bằng Redux Toolkit kết hợp bộ giao diện Ant Design và Tailwind CSS.",
+        "architecture": {
+          "badge": "Role-Based SPA + Redux Toolkit State Slices",
+          "summary": "Phân tách state theo từng domain slice (Auth, CV, Jobs) trong Redux Toolkit giúp luồng ứng tuyển và quản lý tin đăng minh bạch, dễ debug.",
+          "nodes": [
+            {
+              "id": "role-views",
+              "layer": "Multi-Role UI",
+              "title": "Candidate & Recruiter Portals",
+              "tech": ["React.js", "Ant Design", "Tailwind CSS"],
+              "description": "Giao diện tìm kiếm việc làm, quản lý hồ sơ CV cho ứng viên và bảng quản trị tin đăng cho nhà tuyển dụng."
+            },
+            {
+              "id": "redux-store",
+              "layer": "State Management",
+              "title": "Redux Toolkit Slices & Async Thunks",
+              "tech": ["Redux Toolkit", "React Router"],
+              "description": "Điều phối trạng thái xác thực đa vai trò, danh sách công việc đã lưu và tiến trình nộp CV."
+            },
+            {
+              "id": "backend-api",
+              "layer": "API Integration",
+              "title": "Recruitment REST Services",
+              "tech": ["RESTful API", "JWT Auth"],
+              "description": "Cung cấp endpoints quản lý CV, Job postings, tìm kiếm theo kỹ năng/địa điểm và trạng thái ứng tuyển."
+            }
+          ],
+          "dataFlow": [
+            "Người dùng đăng nhập với vai trò Ứng viên hoặc Nhà tuyển dụng; Redux Auth Slice thiết lập quyền truy cập route.",
+            "Ứng viên thực hiện CRUD hồ sơ CV và nộp đơn vào tin tuyển dụng phù hợp.",
+            "Nhà tuyển dụng thực hiện CRUD Job và theo dõi danh sách CV ứng tuyển trực tiếp trên dashboard."
+          ]
+        },
+        "responsibilities": [
+          "Xây dựng base source code cho nhóm 4 thành viên: tổ chức component, UI layout, hệ thống routing và Redux Toolkit store.",
+          "Phát triển trực tiếp hai phân hệ cốt lõi: CRUD Hồ sơ CV và CRUD Tin tuyển dụng (Job)."
+        ],
+        "challenges": [
+          {
+            "title": "Quản lý phân quyền điều hướng giữa Ứng viên và Nhà tuyển dụng",
+            "problem": "Nhiều màn hình dùng chung layout nhưng khác hành động và quyền truy cập dữ liệu tùy theo loại tài khoản.",
+            "solution": "Thiết kế RoleGuard wrapper cho React Router kết hợp Redux selector chuẩn hóa giúp kiểm soát truy cập tập trung."
+          }
+        ],
+        "metrics": [
+          {
+            "value": "2 luồng",
+            "label": "Stakeholders hoàn chỉnh",
+            "detail": "Phục vụ đồng thời Candidate Seekers & Job Seekers"
+          },
+          {
+            "value": "Redux Toolkit",
+            "label": "Quản lý state tập trung",
+            "detail": "Chuẩn hóa toàn bộ luồng CRUD CV & Job"
+          }
+        ],
+        "techStack": ["React.js", "Vite", "Redux Toolkit", "Tailwind CSS", "Ant Design"],
+        "links": {
+          "repo": "https://gitlab.com/luanduong14/sdn301m-bestcv-group6",
+          "repoLabel": "GitLab Repository"
+        },
+        "screens": [
+          {
+            "title": "Cổng Tuyển dụng & Quản lý Hồ sơ BestCV",
+            "caption": "Luồng tìm việc, quản lý CV và đăng tin tuyển dụng đa vai trò.",
+            "type": "recruitment-portal",
+            "highlights": ["Candidate CV Manager", "Recruiter Job CRUD", "Redux Toolkit Store"]
+          }
+        ]
+      }
+    ],
+    "skillBento": [
+      {
+        "id": "frontend-core",
+        "title": "Frontend Frameworks & Core",
+        "subtitle": "Nền tảng phát triển Web-App hiện đại",
+        "description": "Làm chủ hệ sinh thái React.js & Next.js (App Router, SSR/SSG) cho sản phẩm thực tế, đồng thời có khả năng triển khai dự án hoàn chỉnh với Angular 17+ và TypeScript strict.",
+        "colSpan": "lg:col-span-2",
+        "accent": "sky",
+        "skills": [
+          { "name": "React.js", "level": "Core" },
+          { "name": "Next.js (App Router / SSR)", "level": "Core" },
+          { "name": "TypeScript", "level": "Core" },
+          { "name": "JavaScript (ES6+)", "level": "Core" },
+          { "name": "Angular 17", "level": "Production" },
+          { "name": "Vite", "level": "Core" },
+          { "name": "HTML5 / Semantic SEO", "level": "Core" }
+        ],
+        "highlights": [
+          "Thiết kế Base Source Architecture cho nhóm 3–5 dev",
+          "Tối ưu hóa SSR, Dynamic Import, Code Splitting & Core Web Vitals"
+        ]
+      },
+      {
+        "id": "ui-design-systems",
+        "title": "UI Engineering & Design Systems",
+        "subtitle": "Chuẩn hóa thẩm mỹ, Responsive & Motion",
+        "description": "Xây dựng giao diện sạch sẽ, accessible, tương thích cảm ứng Mobile/Safari với hệ sinh thái UI hiện đại.",
+        "colSpan": "lg:col-span-1",
+        "accent": "indigo",
+        "skills": [
+          { "name": "Tailwind CSS", "level": "Core" },
+          { "name": "shadcn/ui (Radix UI)", "level": "Core" },
+          { "name": "Ant Design / NG-ZORRO", "level": "Production" },
+          { "name": "Framer Motion", "level": "Production" },
+          { "name": "CSS3 / SCSS", "level": "Core" },
+          { "name": "Swiper.js", "level": "Production" }
+        ],
+        "highlights": [
+          "Responsive Mobile-First & Dark Mode",
+          "Tôn trọng prefers-reduced-motion & A11y"
+        ]
+      },
+      {
+        "id": "state-data-sync",
+        "title": "State Management & Data Fetching",
+        "subtitle": "Đồng bộ dữ liệu phức tạp & biểu mẫu",
+        "description": "Tách bạch rõ Client-state và Server-state giúp ứng dụng phản hồi nhanh, giảm gọi API thừa và kiểm soát lỗi chặt chẽ.",
+        "colSpan": "lg:col-span-1",
+        "accent": "emerald",
+        "skills": [
+          { "name": "TanStack Query (React Query)", "level": "Core" },
+          { "name": "Redux Toolkit", "level": "Core" },
+          { "name": "Zustand", "level": "Production" },
+          { "name": "React Hook Form + Zod", "level": "Core" },
+          { "name": "RxJS", "level": "Familiar" },
+          { "name": "RESTful API / GraphQL", "level": "Production" }
+        ],
+        "highlights": [
+          "Caching, Debounce & Optimistic Updates",
+          "Schema-driven Form Validation"
+        ]
+      },
+      {
+        "id": "gis-backend-tooling",
+        "title": "Bản đồ số GIS, Document Engine & Backend cơ bản",
+        "subtitle": "Tích hợp chuyên sâu & tư duy Full-stack",
+        "description": "Kinh nghiệm thực tế tích hợp bản đồ số Nhật Bản / quốc tế, xử lý xuất văn bản nghiệp vụ phía trình duyệt và hiểu rõ luồng Backend.",
+        "colSpan": "lg:col-span-2",
+        "accent": "amber",
+        "skills": [
+          { "name": "Zenrin Map API (Japan GIS)", "level": "Production" },
+          { "name": "Google Maps API", "level": "Production" },
+          { "name": "docx.js (Client Word Engine)", "level": "Production" },
+          { "name": "Node.js / Express.js", "level": "Familiar" },
+          { "name": "MongoDB / MySQL", "level": "Familiar" },
+          { "name": "Git (GitHub / GitLab)", "level": "Core" }
+        ],
+        "highlights": [
+          "Đồng bộ không gian bản đồ (Spatial Viewport Sync)",
+          "Phối hợp API contract hiệu quả với đội Backend & QA"
+        ]
+      }
+    ],
+    "allTechMarquee": [
+      "React.js",
+      "Next.js 15",
+      "TypeScript",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "TanStack Query",
+      "Redux Toolkit",
+      "Zustand",
+      "Angular 17",
+      "Zenrin Map API",
+      "Google Maps API",
+      "Framer Motion",
+      "Ant Design",
+      "docx.js",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Git / GitLab"
+    ],
+    "education": [
+      {
+        "institution": "Đại học FPT (FPT University)",
+        "degree": "Kỹ sư Phần mềm (Bachelor of Software Engineering)",
+        "major": "Software Engineering (Kỹ thuật Phần mềm)",
+        "period": "10/2020 – 01/2025",
+        "gpa": "2.8 / 4.0",
+        "location": "Hà Nội, Việt Nam",
+        "highlights": [
+          "Hoàn thành chương trình đào tạo Kỹ thuật Phần mềm với nền tảng vững chắc về Kiến trúc Phần mềm, Cấu trúc dữ liệu & Phát triển Web.",
+          "Đóng vai trò Frontend Developer chủ chốt xây dựng Base Architecture trong cả Đồ án chuyên ngành (BestCV) và Đồ án tốt nghiệp (ERMS)."
+        ]
+      }
+    ],
+    "activities": [
+      {
+        "title": "HOLA RUN — Giải chạy thường niên Đại học FPT",
+        "organization": "FPT University Hòa Lạc",
+        "period": "06/2022",
+        "description": "Tham gia giải chạy cộng đồng thường niên nhằm gây quỹ đóng góp, hỗ trợ trẻ em có hoàn cảnh khó khăn tại vùng sâu, vùng xa."
+      }
+    ],
+    "languages": [
+      { "name": "Tiếng Việt", "proficiency": "Bản ngữ (Native)" },
+      { "name": "Tiếng Anh", "proficiency": "Đọc hiểu tài liệu kỹ thuật chuyên ngành & giao tiếp văn bản (Reading & Writing)" }
+    ],
+    "interests": [
+      "Bóng đá (Football)",
+      "Cầu lông (Badminton)",
+      "Bi-a (Billiards)",
+      "Tìm hiểu UI/UX & System Architecture"
+    ]
+  }
+}
