@@ -1,13 +1,17 @@
-# Portfolio_NamNH
+# Portfolio — Ngô Hữu Nam (NamNH)
 
-## FACE 1: CONTENT
+- **Live:** https://www.webgiare.xyz/
+- **GitHub:** https://github.com/ngohuunam25-dev
 
--
+## Routes
 
-## FACE 2: LAYOUT
+- `/` — Trang chủ (Hero, Kinh nghiệm, Dự án & Kiến trúc, Năng lực, Liên hệ)
+- `/resume` — CV / Sơ yếu lý lịch (hỗ trợ in A4 & tải PDF)
+- `/[projectId]` — Chi tiết dự án & sơ đồ kiến trúc hệ thống
 
-[Header] - Logo / Ten - NavBar (About, Project, Skills, Contact) - Change mode light - dark
+## Run
 
-## FACE 3: DEVELOPMENT
-
-## FACE 4: GitHub Pages
+```bash
+pnpm install
+pnpm dev
+```
