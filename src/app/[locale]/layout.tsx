@@ -1,10 +1,10 @@
-import React from 'react'
+import { SiteFooter } from '@/components/layout/site-footer'
+import { SiteNavbar } from '@/components/layout/site-navbar'
+import { getPortfolioData } from '@/data/portfolio'
 import type { Metadata } from 'next'
 import { NextIntlClientProvider } from 'next-intl'
 import { getMessages, getTranslations } from 'next-intl/server'
-import { SiteNavbar } from '@/components/layout/site-navbar'
-import { SiteFooter } from '@/components/layout/site-footer'
-import { getPortfolioData } from '@/data/portfolio'
+import React from 'react'
 
 export async function generateMetadata({
   params
@@ -30,6 +30,12 @@ export async function generateMetadata({
     authors: [{ name: personal.fullName }]
   }
 }
+
+
+export function generateStaticParams() {
+  return [{ locale: 'en' }, { locale: 'vi' }, { locale: 'zh' }];
+}
+
 
 export default async function LocaleLayout({
   children,

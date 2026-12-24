@@ -24,10 +24,6 @@ export const viewport: Viewport = {
   maximumScale: 5
 }
 
-export function generateStaticParams() {
-  return [{ locale: 'en' }, { locale: 'vi' }, { locale: 'zh' }];
-}
-
 export default function RootLayout({
   children
 }: Readonly<{
