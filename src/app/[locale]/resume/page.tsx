@@ -1,7 +1,8 @@
 import React from 'react'
 import type { Metadata } from 'next'
 import Image from 'next/image'
-import { getTranslations } from 'next-intl/server'
+import { getTranslations, setRequestLocale } from 'next-intl/server'
+import { routing } from '@/i18n/routing'
 import { Calendar, ExternalLink, Github, Globe, GraduationCap, Mail, MapPin, Phone } from 'lucide-react'
 import { Link } from '@/i18n/navigation'
 import { getPortfolioData } from '@/data/portfolio'
@@ -9,6 +10,10 @@ import { Card, CardContent } from '@/components/ui/card'
 import { Badge } from '@/components/ui/badge'
 import { Separator } from '@/components/ui/separator'
 import { ResumeToolbar } from '@/components/portfolio/resume-toolbar'
+
+export function generateStaticParams() {
+  return routing.locales.map((locale) => ({ locale }))
+}
 
 export async function generateMetadata({
   params
@@ -30,6 +35,7 @@ export default async function ResumePage({
   params: Promise<{ locale: string }>
 }) {
   const { locale } = await params
+  setRequestLocale(locale)
   const t = await getTranslations({ locale, namespace: 'Resume' })
   const { personal, socials, experiences, projects, skillBento, education, activities, languages, interests } =
     getPortfolioData(locale)
