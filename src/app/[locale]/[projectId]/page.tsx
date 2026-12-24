@@ -1,7 +1,7 @@
 import React from 'react'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
-import { getTranslations } from 'next-intl/server'
+import { getTranslations, setRequestLocale } from 'next-intl/server'
 import {
   AlertTriangle,
   ArrowLeft,
@@ -26,6 +26,8 @@ import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { Separator } from '@/components/ui/separator'
 import { ProjectVisualPreview } from '@/components/portfolio/project-visual-preview'
+import { buildProjectMetadata } from '@/lib/seo'
+import { ProjectJsonLd } from '@/components/seo/json-ld'
 
 export function generateStaticParams() {
   return routing.locales.flatMap((locale) =>
@@ -42,19 +44,7 @@ export async function generateMetadata({
   params: Promise<{ locale: string; projectId: string }>
 }): Promise<Metadata> {
   const { locale, projectId } = await params
-  const t = await getTranslations({ locale, namespace: 'ProjectDetail' })
-  const project = getProjectById(projectId, locale)
-
-  if (!project) {
-    return {
-      title: t('notFoundMetaTitle')
-    }
-  }
-
-  return {
-    title: t('metaTitle', { shortTitle: project.shortTitle }),
-    description: project.tagline
-  }
+  return buildProjectMetadata(locale, projectId)
 }
 
 export default async function ProjectDetailPage({
@@ -63,6 +53,7 @@ export default async function ProjectDetailPage({
   params: Promise<{ locale: string; projectId: string }>
 }) {
   const { locale, projectId } = await params
+  setRequestLocale(locale)
   const t = await getTranslations({ locale, namespace: 'ProjectDetail' })
   const project = getProjectById(projectId, locale)
 
@@ -74,6 +65,7 @@ export default async function ProjectDetailPage({
 
   return (
     <article className='py-8 sm:py-12'>
+      <ProjectJsonLd locale={locale} project={project} />
       <div className='mb-8 flex flex-wrap items-center justify-between gap-3'>
         <Button asChild variant='outline' size='sm' className='min-h-10'>
           <Link href='/#projects'>

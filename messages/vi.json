@@ -1,17 +1,43 @@
 {
   "Metadata": {
+    "siteUrl": "https://www.webgiare.xyz",
+    "siteName": "{fullName} ({displayName}) — Portfolio",
+    "shortName": "NamNH Portfolio",
+    "ogLocale": "vi_VN",
+    "category": "technology",
+    "themeColor": "#0f172a",
+    "backgroundColor": "#090d16",
     "titleDefault": "{fullName} ({displayName}) — {role}",
     "titleTemplate": "%s | {fullName}",
+    "description": "Portfolio & Kiến trúc hệ thống của {fullName} ({displayName}) — {role} chuyên sâu React.js, Next.js, TypeScript, Angular 17 & bản đồ số GIS.",
+    "ogTitle": "{fullName} ({displayName}) — {role} | React · Next.js · TypeScript · Angular",
+    "ogDescription": "Khám phá hồ sơ năng lực, kinh nghiệm thực chiến và sơ đồ kiến trúc 6+ dự án Web B2B, CMS doanh nghiệp & GIS Nhật Bản của Ngô Hữu Nam.",
+    "ogImageAlt": "{fullName} ({displayName}) — {role} Portfolio",
+    "resumeOgImageAlt": "CV / Sơ yếu lý lịch — {fullName} ({role})",
+    "projectOgImageAlt": "{title} — Kiến trúc hệ thống bởi {fullName}",
+    "ogBadgeHome": "PORTFOLIO & SYSTEM ARCHITECTURE",
+    "ogBadgeResume": "CURRICULUM VITAE · RESUME",
+    "ogBadgeProject": "CASE STUDY & ARCHITECTURE",
+    "ogStackLine": "React.js · Next.js · TypeScript · Angular 17 · GIS Maps",
+    "breadcrumbHome": "Trang chủ",
+    "breadcrumbProjects": "Dự án",
+    "breadcrumbResume": "CV / Sơ yếu lý lịch",
     "keywords": [
       "Ngô Hữu Nam",
+      "Ngo Huu Nam",
       "NamNH",
       "Frontend Engineer",
       "Frontend Developer",
+      "Lập trình viên Frontend",
       "React.js",
       "Next.js",
       "TypeScript",
       "Angular 17",
-      "Portfolio"
+      "shadcn/ui",
+      "Tailwind CSS",
+      "Zenrin Map GIS",
+      "System Architecture",
+      "Portfolio Frontend Hà Nội"
     ]
   },
   "Common": {
@@ -228,10 +254,10 @@
       "email": "ngohuunam2002@gmail.com",
       "phone": "0327 033 756",
       "phoneHref": "+84327033756",
-      "website": "https://www.webgiare.xyz",
+      "website": "",
       "availability": "Sẵn sàng cho cơ hội mới",
       "yearsOfExperience": "2+ năm",
-      "cvPdfPath": "/cv/Ngo-Huu-Nam_CV.pdf",
+      "cvPdfPath": "/cv/NgoHuuNam_FrontendDeveloper_CV_updated.pdf",
       "codeCard": {
         "fileName": "namnh.config.ts",
         "lines": [

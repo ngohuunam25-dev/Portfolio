@@ -1,8 +1,8 @@
+import { Toaster } from '@/components/ui/toaster'
+import { ThemeProvider } from '@/provider/theme-provider'
 import type { Viewport } from 'next'
 import { JetBrains_Mono, Plus_Jakarta_Sans } from 'next/font/google'
 import './globals.css'
-import { ThemeProvider } from '@/provider/theme-provider'
-import { Toaster } from '@/components/ui/toaster'
 
 const plusJakarta = Plus_Jakarta_Sans({
   subsets: ['latin', 'vietnamese'],

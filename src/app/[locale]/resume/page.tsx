@@ -1,7 +1,8 @@
 import React from 'react'
 import type { Metadata } from 'next'
 import Image from 'next/image'
-import { getTranslations } from 'next-intl/server'
+import { getTranslations, setRequestLocale } from 'next-intl/server'
+import { routing } from '@/i18n/routing'
 import { Calendar, ExternalLink, Github, Globe, GraduationCap, Mail, MapPin, Phone } from 'lucide-react'
 import { Link } from '@/i18n/navigation'
 import { getPortfolioData } from '@/data/portfolio'
@@ -9,6 +10,12 @@ import { Card, CardContent } from '@/components/ui/card'
 import { Badge } from '@/components/ui/badge'
 import { Separator } from '@/components/ui/separator'
 import { ResumeToolbar } from '@/components/portfolio/resume-toolbar'
+import { buildResumeMetadata } from '@/lib/seo'
+import { ResumeJsonLd } from '@/components/seo/json-ld'
+
+export function generateStaticParams() {
+  return routing.locales.map((locale) => ({ locale }))
+}
 
 export async function generateMetadata({
   params
@@ -16,12 +23,7 @@ export async function generateMetadata({
   params: Promise<{ locale: string }>
 }): Promise<Metadata> {
   const { locale } = await params
-  const t = await getTranslations({ locale, namespace: 'Resume' })
-
-  return {
-    title: t('metaTitle'),
-    description: t('metaDescription')
-  }
+  return buildResumeMetadata(locale)
 }
 
 export default async function ResumePage({
@@ -30,6 +32,7 @@ export default async function ResumePage({
   params: Promise<{ locale: string }>
 }) {
   const { locale } = await params
+  setRequestLocale(locale)
   const t = await getTranslations({ locale, namespace: 'Resume' })
   const { personal, socials, experiences, projects, skillBento, education, activities, languages, interests } =
     getPortfolioData(locale)
@@ -37,6 +40,7 @@ export default async function ResumePage({
 
   return (
     <div className='mx-auto max-w-4xl py-8 sm:py-12'>
+      <ResumeJsonLd locale={locale} />
       <ResumeToolbar />
 
       <Card className='print-sheet border-border/85 overflow-hidden shadow-sm'>
@@ -89,15 +93,17 @@ export default async function ResumePage({
                 <Github className='text-primary size-3.5 shrink-0' />
                 <span>{t('githubDisplay')}</span>
               </a>
-              <a
-                href={personal.website}
-                target='_blank'
-                rel='noopener noreferrer'
-                className='hover:text-foreground inline-flex items-center gap-1.5 sm:justify-end'
-              >
-                <Globe className='text-primary size-3.5 shrink-0' />
-                <span>{personal.website.replace(/^https?:\/\//, '')}</span>
-              </a>
+              {personal.website ? (
+                <a
+                  href={personal.website}
+                  target='_blank'
+                  rel='noopener noreferrer'
+                  className='hover:text-foreground inline-flex items-center gap-1.5 sm:justify-end'
+                >
+                  <Globe className='text-primary size-3.5 shrink-0' />
+                  <span>{personal.website.replace(/^https?:\/\//, '')}</span>
+                </a>
+              ) : null}
               <span className='inline-flex items-center gap-1.5 sm:justify-end'>
                 <MapPin className='text-primary size-3.5 shrink-0' />
                 <span>{personal.location}</span>

@@ -1,4 +1,3 @@
-'use server'
 
 import { createContactSchema, getContactValidationCopy, type contactSchemaType } from '@/schemas/contact.schema'
 
