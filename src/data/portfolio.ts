@@ -3,6 +3,7 @@ import prNamNh from '@/assets/home/pr_namnh.png'
 import teracomPreview from '@/assets/home/teracom.webp'
 import viMessages from '../../messages/vi.json'
 import enMessages from '../../messages/en.json'
+import zhMessages from '../../messages/zh.json'
 
 export interface SocialLink {
   id: string
@@ -191,11 +192,13 @@ const projectCoverMap: Record<string, StaticImageData> = {
 
 const rawDictionaries = {
   vi: viMessages.Portfolio,
-  en: enMessages.Portfolio
+  en: enMessages.Portfolio,
+  zh: zhMessages.Portfolio
 } as const
 
 export function getPortfolioData(locale: string = 'vi'): PortfolioConfig {
-  const raw = locale === 'en' ? rawDictionaries.en : rawDictionaries.vi
+  const raw =
+    locale === 'en' ? rawDictionaries.en : locale === 'zh' ? rawDictionaries.zh : rawDictionaries.vi
 
   return {
     ...raw,

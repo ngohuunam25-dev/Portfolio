@@ -137,7 +137,7 @@ export function SiteNavbar() {
             size='sm'
             className='hidden h-9 rounded-lg sm:inline-flex'
           >
-            <Link href={`${locale}/resume`}>
+            <Link href='/resume'>
               <FileText className='size-3.5' />
               <span>{t('resumeBtn')}</span>
             </Link>
